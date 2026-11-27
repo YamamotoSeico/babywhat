@@ -1,0 +1,268 @@
+package com.babywhat.app.content
+
+/**
+ * 홈 화면 "이 시기 알아두면 좋은 것" 카드 (생후 0~24개월).
+ * fromDays..toDays는 생후 일수(1개월 = 30일). 기간이 겹쳐도 괜찮다.
+ * articleId는 앱이 링크하는 필수 글 id만 쓴다.
+ */
+internal fun ageTips(): List<AgeTip> = ageTipsFirstHalfYear() + ageTipsSecondHalfOn()
+
+/** 시작일이 생후 0~5개월인 팁. */
+private fun ageTipsFirstHalfYear(): List<AgeTip> = listOf(
+    AgeTip(
+        fromDays = 0,
+        toDays = 30,
+        title = "모든 잠은 등을 대고",
+        body = "낮잠도 밤잠도 단단하고 평평한 아기 침대에 등을 대고 눕혀요. 잠자리에는 베개, 이불, 인형을 두지 않아요.",
+        articleId = "safe-sleep",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 28,
+        title = "결핵(BCG)은 4주 안에",
+        body = "결핵(BCG) 예방접종은 생후 4주 안에 맞아요. 접종할 수 있는 기관을 예방접종도우미에서 미리 확인하세요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 21,
+        title = "배꼽은 깨끗하고 마르게",
+        body = "탯줄은 보통 생후 1~3주 사이에 떨어져요. 기저귀를 배꼽 아래로 접어 마르게 해 주세요.",
+        articleId = "umbilical-cord",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 21,
+        title = "황달 색 확인하기",
+        body = "밝은 곳에서 피부를 살짝 눌러 노란빛이 배나 다리까지 내려왔는지 봐요. 2주 넘게 계속되면 진료를 받아요.",
+        articleId = "jaundice",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 30,
+        title = "하루 8~12번 먹어요",
+        body = "신생아는 하루 8~12번 이상 먹는 게 정상이에요. 울기 전에 나오는 배고픔 신호를 먼저 알아봐 주세요.",
+        articleId = "hunger-cues",
+    ),
+    AgeTip(
+        fromDays = 3,
+        toDays = 30,
+        title = "기저귀 개수 세기",
+        body = "생후 5일 이후 소변 기저귀가 하루 6개 이상이면 잘 먹고 있다는 신호예요.",
+        articleId = "diaper-basics",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 60,
+        title = "흰 변은 바로 진료",
+        body = "흰색, 회색, 찰흙색 변은 담도폐쇄증 신호일 수 있어요. 사진을 찍어 두고 바로 소아청소년과에 가세요.",
+        articleId = "stool-colors",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 89,
+        title = "3개월 미만 38℃는 응급",
+        body = "생후 3개월 미만 아기가 38.0℃ 이상이면 해열제를 먹이지 말고 바로 소아청소년과나 응급실로 가요.",
+        articleId = "fever",
+    ),
+    AgeTip(
+        fromDays = 14,
+        toDays = 35,
+        title = "1차 영유아건강검진",
+        body = "생후 14~35일에 첫 영유아건강검진을 받아요. 기간이 지나면 받을 수 없으니 미리 예약하세요.",
+        articleId = "checkups",
+    ),
+    AgeTip(
+        fromDays = 14,
+        toDays = 120,
+        title = "울음은 6주 무렵 최고조",
+        body = "생후 6주 무렵 울음이 가장 많고, 3~4개월이면 대부분 줄어요. 끝이 있는 시기예요.",
+        articleId = "colic",
+    ),
+    AgeTip(
+        fromDays = 7,
+        toDays = 150,
+        title = "절대 흔들지 마세요",
+        body = "울음이 멈추지 않아 화가 나면 아기를 아기 침대에 눕히고 잠시 자리를 떠나세요. 아기를 절대 흔들지 마세요.",
+        articleId = "purple-crying-shaken-baby",
+    ),
+    AgeTip(
+        fromDays = 0,
+        toDays = 90,
+        title = "터미타임 시작하기",
+        body = "깨어 있을 때 어른이 지켜보며 하루 여러 번, 몇 분씩 엎드려 놀게 해요.",
+        articleId = "tummy-time",
+    ),
+    AgeTip(
+        fromDays = 3,
+        toDays = 90,
+        title = "부모 마음도 살펴요",
+        body = "우울한 기분이 2주 넘게 이어지면 산후우울일 수 있어요. 엄마도 아빠도 도움을 받을 수 있어요.",
+        articleId = "postpartum-mental-health",
+    ),
+    AgeTip(
+        fromDays = 7,
+        toDays = 90,
+        title = "밤 시간 나누기",
+        body = "밤을 두 구간으로 나눠 번갈아 자면 각자 4~5시간은 이어서 잘 수 있어요.",
+        articleId = "teamwork-rest",
+    ),
+    AgeTip(
+        fromDays = 30,
+        toDays = 59,
+        title = "6가 백신과 B형간염 2차",
+        body = "2·4·6개월에 6가 혼합백신을 맞을 계획이면 1개월 B형간염 2차는 맞지 않아요. 의료진과 미리 상의하세요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 50,
+        toDays = 89,
+        title = "2개월 예방접종",
+        body = "DTaP·폴리오·Hib(혼합백신), 폐렴구균, 로타바이러스 1차를 맞아요. 로타 1차는 생후 15주 0일 전에 꼭 시작해야 해요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 60,
+        toDays = 150,
+        title = "속싸개 졸업 준비",
+        body = "아기가 뒤집으려는 모습을 보이면 속싸개를 그만하고 팔이 나오는 수면조끼로 바꿔요.",
+        articleId = "safe-sleep",
+    ),
+    AgeTip(
+        fromDays = 30,
+        toDays = 180,
+        title = "졸림 신호 놓치지 않기",
+        body = "하품, 눈 비비기, 멍한 눈빛이 보이면 10~20분 안에 재울 준비를 해요.",
+        articleId = "sleep-cues-wake-windows",
+    ),
+    AgeTip(
+        fromDays = 90,
+        toDays = 210,
+        title = "뒤집기 시작, 낙상 주의",
+        body = "아기가 갑자기 뒤집을 수 있어요. 침대나 소파, 기저귀 교환대 위에 혼자 두지 마세요.",
+        articleId = "home-safety",
+    ),
+    AgeTip(
+        fromDays = 110,
+        toDays = 149,
+        title = "4개월 예방접종",
+        body = "DTaP·폴리오·Hib, 폐렴구균, 로타바이러스 2차를 맞아요. 6가 혼합백신을 맞는 아기는 6가 2차를 맞아요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 120,
+        toDays = 209,
+        title = "2차 영유아건강검진",
+        body = "생후 4~6개월에 2차 영유아건강검진을 받아요. 키와 몸무게를 재고 수면, 영양, 안전을 상담받아요.",
+        articleId = "checkups",
+    ),
+    AgeTip(
+        fromDays = 120,
+        toDays = 730,
+        title = "화면은 두 돌 이후에",
+        body = "만 2세 전에는 영상통화 말고는 화면 노출을 피하는 게 좋아요.",
+        articleId = "play-by-age",
+    ),
+    AgeTip(
+        fromDays = 140,
+        toDays = 200,
+        title = "이유식 준비 신호",
+        body = "목을 잘 가누고, 받쳐 주면 앉고, 음식에 관심을 보이면 생후 6개월 무렵 이유식을 시작해요.",
+        articleId = "starting-solids",
+    ),
+    AgeTip(
+        fromDays = 170,
+        toDays = 209,
+        title = "6개월 예방접종",
+        body = "B형간염 3차, DTaP·폴리오·Hib, 폐렴구균 3차를 맞아요(6가라면 6가 3차). RV5를 맞는 아기는 로타 3차도 맞아요.",
+        articleId = "vaccination-guide",
+    ),
+)
+
+/** 시작일이 생후 6개월 이후인 팁. */
+private fun ageTipsSecondHalfOn(): List<AgeTip> = listOf(
+    AgeTip(
+        fromDays = 180,
+        toDays = 365,
+        title = "철분 풍부한 이유식",
+        body = "생후 6개월 무렵부터는 소고기 같은 철분이 풍부한 음식을 이유식에 꼭 넣어 주세요.",
+        articleId = "starting-solids",
+    ),
+    AgeTip(
+        fromDays = 180,
+        toDays = 365,
+        title = "꿀은 돌 이후에",
+        body = "꿀은 영아 보툴리누스증 위험이 있어 돌 전에는 익히거나 빵에 들어간 것도 주지 않아요.",
+        articleId = "starting-solids",
+    ),
+    AgeTip(
+        fromDays = 180,
+        toDays = 365,
+        title = "독감 예방접종",
+        body = "생후 6개월부터 매년 인플루엔자 접종을 해요. 처음 맞는 해에는 4주 간격으로 2번 맞아요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 180,
+        toDays = 540,
+        title = "첫니가 나면 양치 시작",
+        body = "첫니가 나면 불소 치약을 쌀알만큼 묻혀 하루 2번 닦아 주세요.",
+        articleId = "teething",
+    ),
+    AgeTip(
+        fromDays = 210,
+        toDays = 365,
+        title = "질식 위험 음식 조심",
+        body = "포도와 방울토마토는 4등분하고 떡, 통견과류, 사탕, 젤리는 피해요. 먹을 때는 꼭 앉혀서 지켜봐요.",
+        articleId = "starting-solids",
+    ),
+    AgeTip(
+        fromDays = 270,
+        toDays = 389,
+        title = "3차 영유아건강검진",
+        body = "생후 9~12개월에 3차 검진을 받아요. 이때부터 발달선별검사(K-DST)를 해요.",
+        articleId = "checkups",
+    ),
+    AgeTip(
+        fromDays = 360,
+        toDays = 479,
+        title = "돌 무렵 예방접종",
+        body = "MMR, 수두, Hib와 폐렴구균 4차를 맞고, A형간염과 일본뇌염 접종도 시작해요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 365,
+        toDays = 730,
+        title = "생우유는 돌 이후에",
+        body = "돌이 지나면 생우유를 컵으로 마실 수 있어요. 하루 400~500ml 정도면 충분하고, 너무 많이 마시면 밥을 덜 먹어요.",
+        articleId = "starting-solids",
+    ),
+    AgeTip(
+        fromDays = 365,
+        toDays = 730,
+        title = "말 걸기와 책 읽기",
+        body = "아기가 가리키는 것에 이름을 붙여 주고 매일 책을 읽어 주세요. 말이 자라는 가장 좋은 재료예요.",
+        articleId = "play-by-age",
+    ),
+    AgeTip(
+        fromDays = 450,
+        toDays = 569,
+        title = "DTaP 4차 접종",
+        body = "생후 15~18개월에 DTaP 4차를 맞아요. 일본뇌염 다음 접종 날짜도 함께 확인하세요.",
+        articleId = "vaccination-guide",
+    ),
+    AgeTip(
+        fromDays = 540,
+        toDays = 749,
+        title = "4차 검진과 첫 구강검진",
+        body = "생후 18~24개월에 4차 영유아건강검진을, 18~29개월에 첫 구강검진을 받아요.",
+        articleId = "checkups",
+    ),
+    AgeTip(
+        fromDays = 540,
+        toDays = 730,
+        title = "말이 늘지 않는다면",
+        body = "18개월에 세 단어 이상을 말하려 하지 않거나 할 줄 알던 말을 잃으면 의사와 상의해요.",
+        articleId = "milestones-guide",
+    ),
+)
