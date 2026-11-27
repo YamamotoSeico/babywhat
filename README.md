@@ -53,24 +53,9 @@
 
 ## 동작 구조
 
-```mermaid
-flowchart LR
-    subgraph cry [울음 분석 · 기기 안]
-        A[마이크 16kHz 10초<br/>원본 저장 안 함] --> B[특징 추출<br/>음높이·리듬·세기]
-        B --> C[YAMNet<br/>울음인지 확인]
-        C --> D[추정 엔진<br/>+ 육아 기록 + 우리 아기 학습]
-        D --> E[이유 순위·근거·대처법<br/>통증 위험 신호]
-    end
-```
+![울음 분석 흐름](docs/images/flow-cry.png)
 
-```mermaid
-flowchart LR
-    Q[부모의 질문] --> S{위기·응급<br/>표현?}
-    S -- 예 --> H[109·119 안내 먼저 표시]
-    S --> R[앱 육아 자료 검색<br/>글자 2개 단위 BM25]
-    R --> G[Gemini 답변 생성<br/>스트리밍]
-    G --> O[답변 + 참고 글 링크]
-```
+![AI 육아 상담 흐름](docs/images/flow-rag.png)
 
 AI 상담의 대체 경로 (`chat/ModelRace.kt`):
 - 무료 키라 Google 검색 보완 한도가 없으면(429) 검색 없이 같은 모델로 다시 묻습니다.
