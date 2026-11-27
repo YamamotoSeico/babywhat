@@ -25,7 +25,7 @@
 **2. 데이터로 검증하고, 결과를 솔직하게 반영했어요**
 공개 데이터 617개로 검증해 보니 **울음소리만으로 이유를 맞히는 능력은 무작위 수준**(균형 정확도 18%, 찍으면 20%)이었습니다.
 그래서 소리는 울음 감지와 위험 신호 확인에 쓰고, 기록이 뒷받침하지 않으면 단정하지 않고 "단서가 부족해요"와 확인할 순서를 안내하도록 엔진을 고쳤습니다.
-→ [검증 보고서](docs/cry-validation.md)
+→ [검증 보고서](docs/cry-validation.md) · [Python 분석 노트북](notebooks/cry_validation.ipynb)
 
 **3. RAG 챗봇은 앱 자료를 근거로, 안전 장치를 먼저 둬요**
 질문과 관련된 앱 육아 자료를 기기 안에서 BM25로 찾아 Gemini에 함께 보내고, 답변 아래에 참고 글을 연결합니다.
@@ -81,6 +81,7 @@ AI 상담의 대체 경로 (`chat/ModelRace.kt`):
 | 소리 분석 | 자체 신호처리 (YIN, FFT, 리샘플러), YAMNet on LiteRT |
 | AI 상담 | Gemini REST API (`streamGenerateContent`, SSE), 기기 안 BM25 검색, kotlinx-serialization |
 | 테스트 | JUnit, kotlinx-coroutines-test (가상 시간), 공개 데이터셋 평가 (JVM·계측 테스트) |
+| 데이터 분석 | Python, pandas, matplotlib, Jupyter (검증 결과 분석 노트북) |
 | 빌드 | AGP 9.1, Gradle 9.3.1, KSP · minSdk 26 / targetSdk 36 / compileSdk 37 |
 
 ## 프로젝트 구조
@@ -95,6 +96,8 @@ app/src/main/java/com/babywhat/app/
 ├─ data/       Room DB, DataStore, 저장소
 ├─ model/      육아 기록, 울음 분석 기록, 아기 정보
 └─ ui/         Compose 화면 (home, cry, log, guide, mind, chat, profile)
+
+notebooks/     검증 결과 분석 (Python · Jupyter), data/에 엔진이 계산한 점수 CSV
 ```
 
 ## 빌드와 실행
@@ -110,6 +113,13 @@ $env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"
 **AI 상담을 쓰려면** [Google AI Studio](https://aistudio.google.com)에서 무료 API 키를 받아 앱의 **설정 → AI 육아 상담**에 넣거나, `local.properties`에 `GEMINI_API_KEY=키`를 넣고 빌드하세요. 키는 저장소에 올라가지 않습니다.
 
 울음 분석 검증을 다시 돌리는 방법은 [검증 보고서](docs/cry-validation.md#다시-실행하는-방법)에 있습니다.
+
+검증 결과를 Python으로 분석한 노트북은 [`notebooks/cry_validation.ipynb`](notebooks/cry_validation.ipynb)에 있어요. GitHub에서 바로 그래프와 표를 볼 수 있고, 직접 돌리려면:
+
+```powershell
+pip install -r notebooks/requirements.txt
+jupyter lab notebooks/cry_validation.ipynb
+```
 
 ## 한계와 다음 단계
 
