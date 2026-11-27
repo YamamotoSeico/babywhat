@@ -1,0 +1,618 @@
+set,label,file,sampleRate,dspDetected,cryScore,peakCryScore,topClass,topLabel,topScore,millis
+donateacry,belly_pain,549a46d8-9c84-430e-ade8-97eae2bef787-1430130772174-1.7-m-48-bp.wav,8000,true,0.5036,0.9570,19,"Crying, sobbing",0.5036,132
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav,8000,true,0.0673,0.3320,115,"Hoot",0.1043,54
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138506-1.0-m-72-bp.wav,8000,true,0.0066,0.0313,0,"Speech",0.1406,47
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138514-1.0-m-72-bp.wav,8000,true,0.0481,0.1992,0,"Speech",0.1749,46
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138524-1.0-m-72-bp.wav,8000,true,0.0087,0.0195,0,"Speech",0.2383,43
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138536-1.0-m-72-bp.wav,8000,true,0.1178,0.7383,13,"Laughter",0.2945,53
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138545-1.0-m-72-bp.wav,8000,true,0.0114,0.0313,0,"Speech",0.3401,51
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138591-1.0-m-72-bp.wav,8000,true,0.0159,0.0820,0,"Speech",0.1088,52
+donateacry,belly_pain,643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138647-1.0-m-72-bp.wav,8000,true,0.0057,0.0195,1,"Child speech, kid speaking",0.3314,53
+donateacry,belly_pain,69BDA5D6-0276-4462-9BF7-951799563728-1436936185-1.1-m-26-bp.wav,8000,true,0.2157,0.7383,19,"Crying, sobbing",0.2157,43
+donateacry,belly_pain,999bf14b-e417-4b44-b746-9253f81efe38-1430974001343-1.7-m-26-bp.wav,8000,true,0.4964,0.9180,19,"Crying, sobbing",0.4964,47
+donateacry,belly_pain,C421C6FE-DFEE-4080-8AEA-848E7CE4756B-1430548333-1.0-f-26-bp.wav,8000,true,0.2599,0.9414,13,"Laughter",0.3945,51
+donateacry,belly_pain,ae5f103b-5fee-442f-bb1b-d9d0570c46ab-1431533857965-1.7-m-26-bp.wav,8000,true,0.0442,0.2617,0,"Speech",0.5334,41
+donateacry,belly_pain,d6cda191-4962-4308-9a36-46d5648a95ed-1431159262344-1.7-m-04-bp.wav,8000,true,0.4251,0.8516,19,"Crying, sobbing",0.4251,38
+donateacry,belly_pain,d6cda191-4962-4308-9a36-46d5648a95ed-1431159272600-1.7-m-04-bp.wav,8000,true,0.7103,0.9688,19,"Crying, sobbing",0.7103,41
+donateacry,belly_pain,d6cda191-4962-4308-9a36-46d5648a95ed-1431700390946-1.7-m-04-bp.wav,8000,true,0.6355,0.9688,19,"Crying, sobbing",0.6355,40
+donateacry,burping,5afc6a14-a9d8-45f8-b31d-c79dd87cc8c6-1430757039803-1.7-m-48-bu.wav,8000,true,0.6992,0.9688,19,"Crying, sobbing",0.6992,38
+donateacry,burping,79FF400A-97E2-4701-987D-C7C850D5523C-1430089648-1.0-f-48-bu.wav,8000,true,0.4751,0.9570,19,"Crying, sobbing",0.4751,41
+donateacry,burping,7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846915-1.1-f-26-bu.wav,8000,false,0.0989,0.5859,277,"Wind",0.1202,41
+donateacry,burping,7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232208-1.0-f-26-bu.wav,8000,true,0.3864,0.9414,19,"Crying, sobbing",0.3864,44
+donateacry,burping,7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430540826-1.0-f-26-bu.wav,8000,true,0.7230,0.9844,19,"Crying, sobbing",0.7230,41
+donateacry,burping,AEA8AE04-D00E-48A7-8A0B-6D87E2175121-1430563241-1.0-f-72-bu.wav,8000,true,0.0072,0.0586,0,"Speech",0.1899,57
+donateacry,burping,F24DE44B-762C-4149-AC92-96A5E57ED118-1430816949-1.0-m-04-bu.wav,8000,true,0.0778,0.3320,72,"Howl",0.2103,45
+donateacry,burping,af30880e-5f98-4dc0-b37a-be6b21fa0ba3-1431240072536-1.7-m-26-bu.wav,8000,true,0.4492,0.8008,19,"Crying, sobbing",0.4492,45
+donateacry,discomfort,10A40438-09AA-4A21-83B4-8119F03F7A11-1430925142-1.0-f-26-dc.wav,8000,true,0.5060,0.9688,19,"Crying, sobbing",0.5060,51
+donateacry,discomfort,11417AC2-DCC9-48CD-8177-CA8665E51B2F-1436881512-1.1-m-48-dc.wav,8000,false,0.1211,0.5859,0,"Speech",0.2767,52
+donateacry,discomfort,1309B82C-F146-46F0-A723-45345AFA6EA8-1430703937-1.0-f-48-dc.wav,8000,true,0.9390,0.9844,19,"Crying, sobbing",0.9390,70
+donateacry,discomfort,1309B82C-F146-46F0-A723-45345AFA6EA8-1430704008-1.0-f-48-dc.wav,8000,true,0.3816,0.9570,19,"Crying, sobbing",0.3816,69
+donateacry,discomfort,1309B82C-F146-46F0-A723-45345AFA6EA8-1432801693-1.1-f-26-dc.wav,8000,true,0.7674,0.9844,19,"Crying, sobbing",0.7674,64
+donateacry,discomfort,1309B82C-F146-46F0-A723-45345AFA6EA8-1432801703-1.1-f-26-dc.wav,8000,true,0.8203,0.9844,19,"Crying, sobbing",0.8203,66
+donateacry,discomfort,2294E2B2-8E36-4DA6-A898-B947CB9446AB-1436462707-1.1-m-26-dc.wav,8000,true,0.6013,0.9414,19,"Crying, sobbing",0.6013,73
+donateacry,discomfort,64acb345-a61e-4ef3-a5a6-cf83c04b83f1-1430058990597-1.7-m-72-dc.wav,8000,true,0.1270,0.5000,67,"Animal",0.3125,76
+donateacry,discomfort,64acb345-a61e-4ef3-a5a6-cf83c04b83f1-1430059012473-1.7-m-72-dc.wav,8000,true,0.4069,0.8906,19,"Crying, sobbing",0.4069,62
+donateacry,discomfort,665BDF6D-2897-49F9-8AD0-978B3B2A0468-1430530218-1.0-m-26-dc.wav,8000,true,0.0712,0.4141,0,"Speech",0.1791,59
+donateacry,discomfort,79FF400A-97E2-4701-987D-C7C850D5523C-1430089621-1.0-f-48-dc.wav,8000,false,0.1566,0.5000,67,"Animal",0.2031,58
+donateacry,discomfort,79FF400A-97E2-4701-987D-C7C850D5523C-1430089688-1.0-f-48-dc.wav,8000,true,0.5646,0.9844,19,"Crying, sobbing",0.5646,44
+donateacry,discomfort,7b0e160e-0505-459e-8ecb-304d7afae9d2-1437486974312-1.7-m-04-dc.wav,8000,false,0.0123,0.0430,0,"Speech",0.3567,40
+donateacry,discomfort,837fd072-8704-4196-9ff1-1d2c07886e55-1432429478471-1.7-m-22-dc.wav,8000,true,0.1776,0.8516,19,"Crying, sobbing",0.1776,42
+donateacry,discomfort,999bf14b-e417-4b44-b746-9253f81efe38-1430844958178-1.7-m-04-ch.wav,8000,true,0.1538,0.8008,67,"Animal",0.4805,41
+donateacry,discomfort,999bf14b-e417-4b44-b746-9253f81efe38-1430844979531-1.7-m-04-ch.wav,8000,true,0.0234,0.1992,67,"Animal",0.4138,41
+donateacry,discomfort,999bf14b-e417-4b44-b746-9253f81efe38-1430844994519-1.7-m-04-ch.wav,8000,true,0.0502,0.1484,67,"Animal",0.7515,40
+donateacry,discomfort,999bf14b-e417-4b44-b746-9253f81efe38-1430845018393-1.7-m-26-ch.wav,8000,true,0.0454,0.1992,67,"Animal",0.3209,46
+donateacry,discomfort,999bf14b-e417-4b44-b746-9253f81efe38-1430845035663-1.7-m-26-ch.wav,8000,true,0.1283,0.5000,67,"Animal",0.7641,42
+donateacry,discomfort,D1CB71F9-EF76-49B3-A703-41D557444D21-1436863419-1.1-f-26-dc.wav,8000,true,0.8582,0.9570,19,"Crying, sobbing",0.8582,61
+donateacry,discomfort,a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430016981469-1.7-m-26-dc.wav,8000,true,0.2569,0.9414,19,"Crying, sobbing",0.2569,43
+donateacry,discomfort,ae5a462b-5424-4b5b-82d5-07ccb61654ab-1431064345173-1.7-f-48-dc.wav,8000,true,0.5469,0.9844,19,"Crying, sobbing",0.5469,41
+donateacry,discomfort,d6cda191-4962-4308-9a36-46d5648a95ed-1426942891562-1.4-f-48-dc.wav,8000,true,0.0407,0.1992,67,"Animal",0.3708,37
+donateacry,discomfort,d6cda191-4962-4308-9a36-46d5648a95ed-1431086262776-1.7-m-04-ch.wav,8000,true,0.7527,0.9805,19,"Crying, sobbing",0.7527,47
+donateacry,discomfort,d6cda191-4962-4308-9a36-46d5648a95ed-1431161889263-1.7-m-04-dc.wav,8000,true,0.2383,0.6680,19,"Crying, sobbing",0.2383,48
+donateacry,discomfort,f258a8e2-92cd-4843-9da4-80ed26ec8e10-1436944996156-1.7-f-26-ch.wav,8000,true,0.9609,0.9922,19,"Crying, sobbing",0.9609,46
+donateacry,discomfort,f5b29377-7cd6-4688-942c-5a07add39dc5-1437480263225-1.7-f-26-dc.wav,8000,true,0.1893,0.9180,0,"Speech",0.2674,50
+donateacry,hungry,02c3b725-26e4-4a2c-9336-04ddc58836d9-1430726196216-1.7-m-04-hu.wav,8000,true,0.1298,0.7383,494,"Silence",0.3032,47
+donateacry,hungry,02ead89b-aa02-453e-8b83-6ebde9fe7551-1430233132879-1.7-m-26-hu.wav,8000,true,0.1773,0.7383,19,"Crying, sobbing",0.1773,49
+donateacry,hungry,035c6b30-a145-42b9-8d0f-445cd9003d2c-1435948197257-1.7-m-04-hu.wav,8000,true,0.7584,0.9844,19,"Crying, sobbing",0.7584,48
+donateacry,hungry,03abcb8f-400a-47d8-ad82-7e4586cc06be-1431864192133-1.7-f-48-hu.wav,8000,true,0.4814,0.9414,19,"Crying, sobbing",0.4814,47
+donateacry,hungry,045C5483-69E1-4BEC-B1D8-9286D174B9B2-1430102996-1.0-m-04-hu.wav,8000,true,0.3272,0.6680,19,"Crying, sobbing",0.3272,50
+donateacry,hungry,04c3386b-e6bc-4bd0-8456-d46ae21a73fc-1435305829013-1.7-f-26-hu.wav,8000,true,0.0968,0.5859,494,"Silence",0.3350,50
+donateacry,hungry,0776b33b-c41a-4a2e-8b9c-f1c184be00c8-1437123838264-1.7-f-26-hu.wav,8000,true,0.1154,0.5859,127,"Frog",0.1481,48
+donateacry,hungry,08E9485B-2772-444B-A636-77E14DD14A8C-1431493441-1.0-m-04-hu.wav,8000,true,0.2449,0.7383,4,"Babbling",0.3215,49
+donateacry,hungry,08E9485B-2772-444B-A636-77E14DD14A8C-1431493453-1.0-m-04-hu.wav,8000,false,0.0370,0.1992,0,"Speech",0.3960,51
+donateacry,hungry,090C15A8-5406-4EA5-97A3-81F6527227C0-1430147515-1.0-m-72-hu.wav,8000,true,0.2233,0.8516,19,"Crying, sobbing",0.2233,61
+donateacry,hungry,090C15A8-5406-4EA5-97A3-81F6527227C0-1430147525-1.0-m-72-hu.wav,8000,true,0.2139,0.8008,19,"Crying, sobbing",0.2139,49
+donateacry,hungry,090C15A8-5406-4EA5-97A3-81F6527227C0-1430147533-1.0-m-72-hu.wav,8000,true,0.1857,0.6680,19,"Crying, sobbing",0.1857,52
+donateacry,hungry,090C15A8-5406-4EA5-97A3-81F6527227C0-1430147582-1.0-m-72-hu.wav,8000,true,0.2007,0.5000,67,"Animal",0.2464,50
+donateacry,hungry,0D1AD73E-4C5E-45F3-85C4-9A3CB71E8856-1430742197-1.0-m-04-hu.wav,8000,true,0.4615,0.9844,19,"Crying, sobbing",0.4615,52
+donateacry,hungry,0F4B1065-4012-47C8-88B7-ACE11B1A536E-1430038775-1.0-m-04-hu.wav,8000,true,0.7157,0.9805,19,"Crying, sobbing",0.7157,48
+donateacry,hungry,0a983cd2-0078-4698-a048-99ac01eb167a-1433917038889-1.7-f-04-hu.wav,8000,false,0.3786,0.8516,19,"Crying, sobbing",0.3786,44
+donateacry,hungry,0c8f14a9-6999-485b-97a2-913c1cbf099c-1430760379259-1.7-m-26-hu.wav,8000,true,0.2764,0.9180,19,"Crying, sobbing",0.2764,42
+donateacry,hungry,0c8f14a9-6999-485b-97a2-913c1cbf099c-1430760394426-1.7-m-26-hu.wav,8000,true,0.0922,0.6680,0,"Speech",0.4480,46
+donateacry,hungry,0f257dac-7d6f-4575-9192-e3b4dcd3d4ef-1430185441581-1.7-f-26-hu.wav,8000,false,0.0240,0.1484,0,"Speech",0.2635,46
+donateacry,hungry,101c6709-39fb-44dc-b905-7cbeed5714a2-1434361963544-1.7-f-04-hu.wav,8000,true,0.1109,0.4141,67,"Animal",0.2389,41
+donateacry,hungry,10A40438-09AA-4A21-83B4-8119F03F7A11-1430848034-1.0-f-26-hu.wav,8000,true,0.6091,0.9688,19,"Crying, sobbing",0.6091,49
+donateacry,hungry,10A40438-09AA-4A21-83B4-8119F03F7A11-1430848060-1.0-f-26-hu.wav,8000,true,0.5252,0.9805,19,"Crying, sobbing",0.5252,57
+donateacry,hungry,10A40438-09AA-4A21-83B4-8119F03F7A11-1430848070-1.0-f-26-hu.wav,8000,true,0.8392,0.9805,19,"Crying, sobbing",0.8392,42
+donateacry,hungry,10A40438-09AA-4A21-83B4-8119F03F7A11-1430848101-1.0-f-26-hu.wav,8000,true,0.5159,0.9570,19,"Crying, sobbing",0.5159,54
+donateacry,hungry,10A40438-09AA-4A21-83B4-8119F03F7A11-1430925172-1.0-f-26-hu.wav,8000,true,0.4318,0.9414,13,"Laughter",0.5006,47
+donateacry,hungry,11417AC2-DCC9-48CD-8177-CA8665E51B2F-1436881489-1.1-m-48-hu.wav,8000,true,0.4198,0.8516,19,"Crying, sobbing",0.4198,42
+donateacry,hungry,1259bcad-2308-46fa-9a36-b5d8f359886a-1430143617162-1.7-m-04-hu.wav,8000,true,0.6932,0.9570,19,"Crying, sobbing",0.6932,40
+donateacry,hungry,1259bcad-2308-46fa-9a36-b5d8f359886a-1430143644843-1.7-f-04-hu.wav,8000,true,0.5376,0.9570,19,"Crying, sobbing",0.5376,40
+donateacry,hungry,1259bcad-2308-46fa-9a36-b5d8f359886a-1430143668806-1.7-f-04-hu.wav,8000,true,0.1935,0.5859,19,"Crying, sobbing",0.1935,40
+donateacry,hungry,1309B82C-F146-46F0-A723-45345AFA6EA8-1430059849-1.0-f-04-hu.wav,8000,true,0.3074,0.8906,19,"Crying, sobbing",0.3074,44
+donateacry,hungry,1445575b-80ad-477b-8e48-36194cac728e-1430244987914-1.7-f-48-hu.wav,8000,true,0.0697,0.1992,0,"Speech",0.2288,38
+donateacry,hungry,177dc72e-d0f8-47ef-a5a7-3b46878e11a0-1430736358754-1.7-f-26-hu.wav,8000,true,0.1923,0.6680,68,"Domestic animals, pets",0.2497,41
+donateacry,hungry,177dc72e-d0f8-47ef-a5a7-3b46878e11a0-1430736533767-1.7-f-26-hu.wav,8000,true,0.1163,0.6680,0,"Speech",0.2942,40
+donateacry,hungry,177dc72e-d0f8-47ef-a5a7-3b46878e11a0-1430736549614-1.7-f-26-hu.wav,8000,true,0.1235,0.8516,0,"Speech",0.5625,41
+donateacry,hungry,189b78c6-9e78-43f2-bcb8-6cc8a462f4dc-1430807938301-1.7-m-22-hu.wav,8000,true,0.1304,0.5859,72,"Howl",0.5105,45
+donateacry,hungry,19aae3d1-51c6-4ffb-aeb8-efb6ae7ba83e-1436861395462-1.7-m-48-hu.wav,8000,true,0.4554,0.9180,19,"Crying, sobbing",0.4554,50
+donateacry,hungry,1abb2260-a652-4ba7-bd98-7d463312730f-1430041727150-1.7-m-04-hu.wav,8000,true,0.2572,0.8008,19,"Crying, sobbing",0.2572,40
+donateacry,hungry,1b381a1e-88a6-4a48-b889-a5ccdf0aacaf-1430299568333-1.7-f-72-hu.wav,8000,true,0.4763,0.9414,19,"Crying, sobbing",0.4763,41
+donateacry,hungry,1f40790f-68f2-4e7e-845e-715bd97c82d0-1429979568422-1.7-m-04-hu.wav,8000,true,0.0862,0.5000,68,"Domestic animals, pets",0.1635,44
+donateacry,hungry,1f40790f-68f2-4e7e-845e-715bd97c82d0-1429979603276-1.7-m-72-hu.wav,8000,true,0.0029,0.0117,0,"Speech",0.2132,42
+donateacry,hungry,20E2B5A0-40A4-4FD8-8935-AFD1DB833510-1430127670-1.0-m-26-hu.wav,8000,true,0.1505,0.8516,0,"Speech",0.1839,47
+donateacry,hungry,218e6fd7-f9c5-4490-afd7-c4fba174e7d2-1430209174300-1.7-m-72-hu.wav,8000,true,0.3347,0.9414,19,"Crying, sobbing",0.3347,47
+donateacry,hungry,218e6fd7-f9c5-4490-afd7-c4fba174e7d2-1430209252819-1.7-m-72-hu.wav,8000,true,0.0637,0.2617,494,"Silence",0.2055,48
+donateacry,hungry,21c07aff-0a8d-4e74-ad5e-e3c7f7bcb11b-1430031235662-1.7-m-04-hu.wav,8000,true,0.0376,0.2617,67,"Animal",0.3657,51
+donateacry,hungry,21c07aff-0a8d-4e74-ad5e-e3c7f7bcb11b-1430105653796-1.7-m-04-hu.wav,8000,true,0.0340,0.1992,0,"Speech",0.2404,52
+donateacry,hungry,22b43570-d440-475b-b2f1-e528c81081f7-1430663490095-1.7-m-04-hu.wav,8000,true,0.0427,0.1992,0,"Speech",0.1448,52
+donateacry,hungry,2439388A-9CF2-4D3B-9534-E6951FC9EAD4-1436877933-1.1-m-26-hu.wav,8000,false,0.0081,0.0586,0,"Speech",0.0757,53
+donateacry,hungry,2439388A-9CF2-4D3B-9534-E6951FC9EAD4-1436877944-1.1-m-26-hu.wav,8000,false,0.0496,0.5859,0,"Speech",0.3576,53
+donateacry,hungry,2439388A-9CF2-4D3B-9534-E6951FC9EAD4-1436877953-1.1-m-26-hu.wav,8000,true,0.0249,0.1992,114,"Owl",0.1523,52
+donateacry,hungry,24f2a4e1-7161-42a3-a2a2-a29a2422c0b8-1430814730789-1.7-f-26-hu.wav,8000,true,0.1085,0.7383,494,"Silence",0.3407,47
+donateacry,hungry,24f2a4e1-7161-42a3-a2a2-a29a2422c0b8-1430814741368-1.7-f-26-hu.wav,8000,true,0.1217,0.8516,494,"Silence",0.2963,52
+donateacry,hungry,24f94b49-c8bc-4ed2-b43a-80b099f12936-1430534429690-1.7-m-04-hu.wav,8000,true,0.0901,0.4141,294,"Vehicle",0.2320,52
+donateacry,hungry,24f94b49-c8bc-4ed2-b43a-80b099f12936-1430534715095-1.7-m-04-hu.wav,8000,true,0.0108,0.0430,0,"Speech",0.2425,53
+donateacry,hungry,2562ad82-485a-44c2-ad25-f70fce71480b-1430045593479-1.7-m-72-hu.wav,8000,true,0.0216,0.1094,67,"Animal",0.2145,51
+donateacry,hungry,2602b7c2-e96d-42f6-9767-f1ae74925ef8-1431376228657-1.7-f-22-hu.wav,8000,true,0.0538,0.5000,0,"Speech",0.3531,46
+donateacry,hungry,2EE636FB-BD76-4118-A0EF-82FAFC32301F-1436586600-1.1-f-04-hu.wav,8000,true,0.0406,0.1992,0,"Speech",0.4669,49
+donateacry,hungry,2F1C0515-EC8E-44C1-ABEA-E04EB475543A-1432143888-1.1-m-22-hu.wav,8000,true,0.0153,0.1094,494,"Silence",0.2641,51
+donateacry,hungry,2a0e6a88-b049-4f46-a3d6-d73ffae470d5-1430770144865-1.7-m-04-hu.wav,8000,false,0.0736,0.4141,0,"Speech",0.5445,52
+donateacry,hungry,2a0e6a88-b049-4f46-a3d6-d73ffae470d5-1430770161530-1.7-m-04-hu.wav,8000,true,0.3798,0.9180,19,"Crying, sobbing",0.3798,46
+donateacry,hungry,2ad6d558-32f2-4bfd-99c5-cbd31ee3bb11-1430064396119-1.7-m-72-hu.wav,8000,true,0.0436,0.1484,0,"Speech",0.4482,47
+donateacry,hungry,2e25d0a5-0b2b-44ef-8491-e445b16ea75c-1430056314272-1.7-f-26-hu.wav,8000,true,0.0410,0.2617,494,"Silence",0.2568,47
+donateacry,hungry,2e25d0a5-0b2b-44ef-8491-e445b16ea75c-1430056332640-1.7-f-26-hu.wav,8000,true,0.1445,0.5859,494,"Silence",0.2116,50
+donateacry,hungry,3030d0e9-0c9b-4616-9b83-f10dc2dedbfd-1430053447333-1.7-m-26-hu.wav,8000,true,0.3434,0.9414,19,"Crying, sobbing",0.3434,46
+donateacry,hungry,3030d0e9-0c9b-4616-9b83-f10dc2dedbfd-1430053456045-1.7-m-26-hu.wav,8000,true,0.1257,0.5000,68,"Domestic animals, pets",0.1562,49
+donateacry,hungry,3030d0e9-0c9b-4616-9b83-f10dc2dedbfd-1430053464739-1.7-m-26-hu.wav,8000,true,0.0179,0.1992,0,"Speech",0.7962,49
+donateacry,hungry,3030d0e9-0c9b-4616-9b83-f10dc2dedbfd-1430053594259-1.7-m-26-hu.wav,8000,true,0.7741,0.9805,19,"Crying, sobbing",0.7741,44
+donateacry,hungry,3030d0e9-0c9b-4616-9b83-f10dc2dedbfd-1430326171876-1.7-m-26-hu.wav,8000,true,0.5817,0.9805,19,"Crying, sobbing",0.5817,47
+donateacry,hungry,30c2cee4-b682-4dcb-86b9-7fa6f36f1b66-1430728411287-1.7-f-72-hu.wav,8000,true,0.2788,0.7383,13,"Laughter",0.3224,46
+donateacry,hungry,31e785de-b0c9-464f-88e2-bd8f1dd5cda4-1433403682898-1.7-m-04-hu.wav,8000,true,0.1481,0.5859,67,"Animal",0.5146,46
+donateacry,hungry,323cab80-2551-4a46-8c3d-62c7a5264afa-1430382588301-1.7-m-22-hu.wav,8000,true,0.1614,0.5000,67,"Animal",0.1755,61
+donateacry,hungry,35D58153-7AB7-443D-BED0-2D7ABF73743F-1431855847-1.1-m-04-hu.wav,8000,true,0.3963,0.9570,19,"Crying, sobbing",0.3963,53
+donateacry,hungry,36f1b3ec-3d2a-470e-af6f-0a8cc11b2723-1430237012976-1.7-m-04-hu.wav,8000,true,0.0838,0.5000,0,"Speech",0.1337,47
+donateacry,hungry,37105492-58b1-432e-a1ce-ea154425abab-1430744728397-1.7-f-26-hu.wav,8000,true,0.0550,0.3320,68,"Domestic animals, pets",0.2374,51
+donateacry,hungry,375308C6-F894-49A5-B246-8C2819E9C6ED-1430416651-1.0-m-04-hu.wav,8000,true,0.0877,0.6680,0,"Speech",0.3308,50
+donateacry,hungry,376C006E-3664-4056-80D0-7661F631A062-1436930593-1.1-m-26-hu.wav,8000,true,0.5898,0.9883,19,"Crying, sobbing",0.5898,51
+donateacry,hungry,39180491-e076-4300-b5de-24e812dca6fe-1435708371348-1.7-f-04-hu.wav,8000,true,0.0898,0.2617,0,"Speech",0.2575,50
+donateacry,hungry,3941D08C-5A97-48A4-8830-091D878137F6-1430099813-1.0-m-72-hu.wav,8000,true,0.7109,0.9688,19,"Crying, sobbing",0.7109,47
+donateacry,hungry,3941D08C-5A97-48A4-8830-091D878137F6-1430099826-1.0-m-72-hu.wav,8000,true,0.7515,0.9805,19,"Crying, sobbing",0.7515,51
+donateacry,hungry,3BF71DAF-2A9E-4355-89D3-41AC37E94083-1437281306-1.1-f-26-hu.wav,8000,true,0.1746,0.5859,4,"Babbling",0.3465,52
+donateacry,hungry,3DF341FA-E90B-4335-A51A-A9B0769150CE-1436859277-1.1-m-04-hu.wav,8000,true,0.2248,0.8516,0,"Speech",0.3077,50
+donateacry,hungry,3DF341FA-E90B-4335-A51A-A9B0769150CE-1436859328-1.1-m-04-hu.wav,8000,true,0.1842,0.8008,19,"Crying, sobbing",0.1842,52
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430122005544-1.7-m-26-hu.wav,8000,true,0.0144,0.1484,0,"Speech",0.6944,46
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430122381138-1.7-m-26-hu.wav,8000,true,0.0054,0.0586,0,"Speech",0.7984,48
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430122479873-1.7-m-26-hu.wav,8000,true,0.1196,0.6680,0,"Speech",0.4588,53
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430123758633-1.7-m-26-hu.wav,8000,true,0.5820,0.9688,19,"Crying, sobbing",0.5820,56
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430124221551-1.7-m-26-hu.wav,8000,true,0.2284,0.8008,13,"Laughter",0.6085,50
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430142760958-1.7-m-26-hu.wav,8000,true,0.4462,0.7383,13,"Laughter",0.4814,49
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430142784308-1.7-m-26-hu.wav,8000,true,0.5781,0.9805,19,"Crying, sobbing",0.5781,51
+donateacry,hungry,3bb2445a-9ae9-4dc8-9a2e-86c696ffa405-1430146536552-1.7-m-26-hu.wav,8000,true,0.3870,0.8906,19,"Crying, sobbing",0.3870,48
+donateacry,hungry,3c0b4e07-33ec-4d68-a6b2-5f5dcb8cff8e-1430070829977-1.7-m-26-hu.wav,8000,true,0.1890,0.7383,19,"Crying, sobbing",0.1890,48
+donateacry,hungry,3c51dedc-6e4c-47dd-a179-86a25e95f1ef-1430651019625-1.7-m-04-hu.wav,8000,true,0.0400,0.1094,0,"Speech",0.2067,48
+donateacry,hungry,3c51dedc-6e4c-47dd-a179-86a25e95f1ef-1430651049104-1.7-m-72-hu.wav,8000,true,0.0207,0.0586,67,"Animal",0.2611,53
+donateacry,hungry,3d3e244d-20b1-4ec3-9732-92dcd14ff35a-1436961241219-1.7-m-72-hu.wav,8000,false,0.0039,0.0313,277,"Wind",0.1198,47
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430466164038-1.7-f-26-hu.wav,8000,true,0.0219,0.1094,0,"Speech",0.3573,46
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430466176951-1.7-f-26-hu.wav,8000,true,0.0003,0.0039,0,"Speech",0.3425,59
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430466393384-1.7-f-26-hu.wav,8000,true,0.0953,0.3320,0,"Speech",0.1665,60
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477691332-1.7-f-26-hu.wav,8000,true,0.0989,0.8516,0,"Speech",0.4627,55
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477717469-1.7-f-26-hu.wav,8000,true,0.2879,0.7383,19,"Crying, sobbing",0.2879,52
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477726097-1.7-f-26-hu.wav,8000,true,0.3131,0.9688,19,"Crying, sobbing",0.3131,59
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477756469-1.7-f-26-hu.wav,8000,true,0.4072,0.8906,19,"Crying, sobbing",0.4072,49
+donateacry,hungry,40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477780076-1.7-f-26-hu.wav,8000,true,0.0517,0.3320,0,"Speech",0.4312,51
+donateacry,hungry,415d69b4-6d84-4bf8-97b0-10f8f108dc1d-1430739498797-1.7-m-04-hu.wav,8000,false,0.0015,0.0039,67,"Animal",0.1262,54
+donateacry,hungry,415d69b4-6d84-4bf8-97b0-10f8f108dc1d-1430739528719-1.7-m-04-hu.wav,8000,false,0.0225,0.1484,67,"Animal",0.1472,51
+donateacry,hungry,42ec6f14-6ba6-457f-8a80-101ee201195c-1431345009828-1.7-m-22-hu.wav,8000,false,0.0180,0.0820,67,"Animal",0.1169,45
+donateacry,hungry,459c3f85-5710-4efa-bcc9-8012aa1af55e-1430034880215-1.7-f-48-hu.wav,8000,true,0.2671,0.7383,19,"Crying, sobbing",0.2671,45
+donateacry,hungry,459c3f85-5710-4efa-bcc9-8012aa1af55e-1430034895673-1.7-f-48-hu.wav,8000,true,0.7629,0.9688,19,"Crying, sobbing",0.7629,41
+donateacry,hungry,46002244-7304-45DC-BF69-B6EC2BB25009-1436902364-1.1-f-48-hu.wav,8000,true,0.7812,0.9883,19,"Crying, sobbing",0.7812,41
+donateacry,hungry,4CD5903D-E2CE-401E-B898-D873C763F44B-1430727644-1.0-m-26-hu.wav,8000,true,0.3248,0.8906,19,"Crying, sobbing",0.3248,41
+donateacry,hungry,4CD5903D-E2CE-401E-B898-D873C763F44B-1430727653-1.0-m-26-hu.wav,8000,true,0.1148,0.5859,4,"Babbling",0.1782,46
+donateacry,hungry,4D43D6CD-C084-4081-ABF3-8B25951B2D75-1430146631-1.0-m-04-hu.wav,8000,true,0.3059,0.9180,19,"Crying, sobbing",0.3059,70
+donateacry,hungry,4be720ce-a5e5-4a48-930f-a212f8a239f6-1434737668804-1.7-f-48-hu.wav,8000,true,0.0742,0.5859,67,"Animal",0.1582,60
+donateacry,hungry,4be720ce-a5e5-4a48-930f-a212f8a239f6-1434737694572-1.7-f-48-hu.wav,8000,true,0.3454,0.9570,19,"Crying, sobbing",0.3454,78
+donateacry,hungry,4be720ce-a5e5-4a48-930f-a212f8a239f6-1434774932733-1.7-f-48-hu.wav,8000,true,0.6195,0.9688,19,"Crying, sobbing",0.6195,48
+donateacry,hungry,4be720ce-a5e5-4a48-930f-a212f8a239f6-1434774947458-1.7-f-48-hu.wav,8000,true,0.6260,0.9414,19,"Crying, sobbing",0.6260,41
+donateacry,hungry,4cefc13c-e7c0-4b5a-bddb-c40c103e640a-1431583459308-1.7-f-26-hu.wav,8000,true,0.0837,0.2617,68,"Domestic animals, pets",0.2406,37
+donateacry,hungry,4cefc13c-e7c0-4b5a-bddb-c40c103e640a-1431583470764-1.7-f-26-hu.wav,8000,true,0.4300,0.9883,19,"Crying, sobbing",0.4300,37
+donateacry,hungry,50DC5FBC-AC95-44F2-B55F-E4E5FB03AC96-1430007656-1.0-m-26-hu.wav,8000,true,0.5667,0.9180,19,"Crying, sobbing",0.5667,47
+donateacry,hungry,50DC5FBC-AC95-44F2-B55F-E4E5FB03AC96-1430007668-1.0-m-26-hu.wav,8000,true,0.4189,0.8516,13,"Laughter",0.4396,48
+donateacry,hungry,50DC5FBC-AC95-44F2-B55F-E4E5FB03AC96-1430007691-1.0-m-26-hu.wav,8000,true,0.2975,0.8008,13,"Laughter",0.3122,47
+donateacry,hungry,50DC5FBC-AC95-44F2-B55F-E4E5FB03AC96-1430108024-1.0-m-26-hu.wav,8000,true,0.5712,0.9414,19,"Crying, sobbing",0.5712,48
+donateacry,hungry,52dfc27a-fbc4-4d9f-bbcf-6406c919324a-1430041644396-1.7-m-26-hu.wav,8000,true,0.0784,0.2617,4,"Babbling",0.1626,48
+donateacry,hungry,52dfc27a-fbc4-4d9f-bbcf-6406c919324a-1430041657947-1.7-m-26-hu.wav,8000,true,0.6040,0.9688,19,"Crying, sobbing",0.6040,52
+donateacry,hungry,539FDD32-6326-422E-A707-FCF063D3426C-1437073534-1.1-f-26-hu.wav,8000,true,0.0595,0.2617,0,"Speech",0.3218,52
+donateacry,hungry,539FDD32-6326-422E-A707-FCF063D3426C-1437073544-1.1-f-26-hu.wav,8000,true,0.0589,0.1992,0,"Speech",0.1247,52
+donateacry,hungry,549a46d8-9c84-430e-ade8-97eae2bef787-1430130669340-1.7-m-48-hu.wav,8000,true,0.3600,0.9180,19,"Crying, sobbing",0.3600,50
+donateacry,hungry,549a46d8-9c84-430e-ade8-97eae2bef787-1430130686288-1.7-m-48-hu.wav,8000,true,0.2767,0.8516,19,"Crying, sobbing",0.2767,46
+donateacry,hungry,549a46d8-9c84-430e-ade8-97eae2bef787-1430130702316-1.7-m-48-hu.wav,8000,true,0.5006,0.8906,19,"Crying, sobbing",0.5006,40
+donateacry,hungry,549a46d8-9c84-430e-ade8-97eae2bef787-1430130714659-1.7-m-48-hu.wav,8000,true,0.2731,0.6680,67,"Animal",0.3969,40
+donateacry,hungry,549a46d8-9c84-430e-ade8-97eae2bef787-1430130760929-1.7-m-48-hu.wav,8000,true,0.4567,0.8906,19,"Crying, sobbing",0.4567,40
+donateacry,hungry,5728DDD6-149B-412F-A14B-C29B9B5E415F-1432635035-1.0-m-26-hu.wav,8000,true,0.3356,0.8906,4,"Babbling",0.3516,40
+donateacry,hungry,5728DDD6-149B-412F-A14B-C29B9B5E415F-1432635047-1.0-m-26-hu.wav,8000,true,0.4150,0.9570,19,"Crying, sobbing",0.4150,40
+donateacry,hungry,5728DDD6-149B-412F-A14B-C29B9B5E415F-1432635069-1.0-m-26-hu.wav,8000,true,0.2347,0.5859,4,"Babbling",0.2788,42
+donateacry,hungry,5C2F730C-9721-40B7-A2D8-C257DB518978-1429966327-1.0-m-04-hu.wav,8000,true,0.3789,0.9180,19,"Crying, sobbing",0.3789,41
+donateacry,hungry,5C2F730C-9721-40B7-A2D8-C257DB518978-1429966336-1.0-m-04-hu.wav,8000,false,0.2260,0.6680,19,"Crying, sobbing",0.2260,40
+donateacry,hungry,5E01DC60-1DE3-4AF9-A661-7F649EAE457D-1430141106-1.0-m-26-hu.wav,8000,true,0.5613,0.9414,19,"Crying, sobbing",0.5613,41
+donateacry,hungry,5afc6a14-a9d8-45f8-b31d-c79dd87cc8c6-1430757081034-1.7-m-48-hu.wav,8000,true,0.4606,0.9414,19,"Crying, sobbing",0.4606,45
+donateacry,hungry,5b49f19f-a3a7-411e-bb32-755da3cbd6f0-1430029991480-1.7-m-48-hu.wav,8000,true,0.0619,0.6680,0,"Speech",0.2043,46
+donateacry,hungry,5f0a1ed4-ee2c-493c-bc00-6b56aad78a72-1430933240505-1.7-m-72-hu.wav,8000,true,0.0280,0.1992,67,"Animal",0.1764,43
+donateacry,hungry,5f651112-d2a3-4911-b3a5-f37bfc092494-1430734658837-1.7-m-72-hu.wav,8000,true,0.1409,0.3320,13,"Laughter",0.1965,40
+donateacry,hungry,602b06a7-31f0-4370-b35a-9cc81d205958-1430739585531-1.7-m-04-hu.wav,8000,true,0.0883,0.3320,0,"Speech",0.2218,41
+donateacry,hungry,602b06a7-31f0-4370-b35a-9cc81d205958-1430739609286-1.7-f-72-hu.wav,8000,true,0.0063,0.0313,67,"Animal",0.6686,56
+donateacry,hungry,602b06a7-31f0-4370-b35a-9cc81d205958-1430907796431-1.7-f-72-hu.wav,8000,true,0.0288,0.1992,69,"Dog",0.2245,46
+donateacry,hungry,63CA92F7-973A-4DCA-A410-7B19811A2478-1430041884-1.0-f-26-hu.wav,8000,false,0.2016,0.7383,19,"Crying, sobbing",0.2016,48
+donateacry,hungry,63CA92F7-973A-4DCA-A410-7B19811A2478-1430041902-1.0-f-26-hu.wav,8000,true,0.1758,0.8906,19,"Crying, sobbing",0.1758,45
+donateacry,hungry,64acb345-a61e-4ef3-a5a6-cf83c04b83f1-1430045478300-1.7-m-72-hu.wav,8000,true,0.0589,0.2617,67,"Animal",0.2760,38
+donateacry,hungry,64acb345-a61e-4ef3-a5a6-cf83c04b83f1-1430058973897-1.7-m-72-hu.wav,8000,true,0.1624,0.7383,0,"Speech",0.2783,37
+donateacry,hungry,653bf718-94bd-40d0-af7c-8fe44e07640c-1430759214066-1.7-m-04-hu.wav,8000,true,0.1235,0.4141,19,"Crying, sobbing",0.1235,40
+donateacry,hungry,653bf718-94bd-40d0-af7c-8fe44e07640c-1430759231913-1.7-m-04-hu.wav,8000,true,0.0688,0.2617,68,"Domestic animals, pets",0.1863,40
+donateacry,hungry,6639C63C-F634-489C-91B3-E3DB5930EFD5-1431370257-1.1-m-04-hu.wav,8000,true,0.1692,0.4141,0,"Speech",0.2127,39
+donateacry,hungry,6639C63C-F634-489C-91B3-E3DB5930EFD5-1431370278-1.1-m-04-hu.wav,8000,true,0.2278,0.4141,21,"Whimper",0.2278,42
+donateacry,hungry,67414C5E-0EB2-48FD-8391-FCF085FDB6D9-1430050964-1.0-m-04-hu.wav,8000,true,0.2284,0.8516,0,"Speech",0.2359,41
+donateacry,hungry,69374818-7b73-48ac-8200-e6a225e293fb-1430746080630-1.7-m-04-hu.wav,8000,true,0.0931,0.2617,0,"Speech",0.2181,38
+donateacry,hungry,69374818-7b73-48ac-8200-e6a225e293fb-1430746091424-1.7-m-04-hu.wav,8000,true,0.0049,0.0156,0,"Speech",0.5801,36
+donateacry,hungry,6bd76f21-f279-4c46-9453-58c95e7b2475-1430767927715-1.7-m-72-hu.wav,8000,true,0.0339,0.1992,67,"Animal",0.3424,42
+donateacry,hungry,6d922623-8424-4625-be4c-4964e0c9e25c-1434898452774-1.7-m-04-hu.wav,8000,true,0.0018,0.0117,0,"Speech",0.4387,47
+donateacry,hungry,7060a4f6-4c0c-494b-912c-ae60158b185a-1436931995150-1.7-f-04-hu.wav,8000,true,0.0156,0.0820,0,"Speech",0.1764,49
+donateacry,hungry,70d30513-0ec3-49e4-9976-e85785e85c2d-1431033372810-1.7-m-04-hu.wav,8000,true,0.1782,0.9688,19,"Crying, sobbing",0.1782,49
+donateacry,hungry,70d30513-0ec3-49e4-9976-e85785e85c2d-1431033390358-1.7-m-04-hu.wav,8000,true,0.6064,0.9570,19,"Crying, sobbing",0.6064,49
+donateacry,hungry,70d30513-0ec3-49e4-9976-e85785e85c2d-1431033405793-1.7-m-04-hu.wav,8000,true,0.8137,0.9805,19,"Crying, sobbing",0.8137,50
+donateacry,hungry,719bb382-a592-46b7-82d2-8b4a625263b7-1430376267895-1.7-m-48-hu.wav,8000,true,0.0622,0.7383,494,"Silence",0.4420,52
+donateacry,hungry,719bb382-a592-46b7-82d2-8b4a625263b7-1430376483385-1.7-m-48-hu.wav,8000,false,0.0778,0.5859,494,"Silence",0.3224,51
+donateacry,hungry,719bb382-a592-46b7-82d2-8b4a625263b7-1430376501744-1.7-m-48-hu.wav,8000,true,0.4474,0.9570,19,"Crying, sobbing",0.4474,49
+donateacry,hungry,719bb382-a592-46b7-82d2-8b4a625263b7-1430376562788-1.7-m-48-hu.wav,8000,true,0.0060,0.0430,0,"Speech",0.2593,50
+donateacry,hungry,743E7CCA-D32B-40B6-9541-9808122D3F6B-1436860011-1.1-f-26-hu.wav,8000,true,0.8516,0.9844,19,"Crying, sobbing",0.8516,48
+donateacry,hungry,743E7CCA-D32B-40B6-9541-9808122D3F6B-1436860028-1.1-f-26-hu.wav,8000,true,0.5054,0.9180,19,"Crying, sobbing",0.5054,50
+donateacry,hungry,743E7CCA-D32B-40B6-9541-9808122D3F6B-1436860053-1.1-f-26-hu.wav,8000,true,0.6956,0.9688,19,"Crying, sobbing",0.6956,52
+donateacry,hungry,743E7CCA-D32B-40B6-9541-9808122D3F6B-1436860161-1.1-f-26-hu.wav,8000,true,0.7758,0.9688,19,"Crying, sobbing",0.7758,50
+donateacry,hungry,7616E8F4-B1A7-45A6-9A0C-C9BB2DE64FC3-1436868751-1.1-m-72-hu.wav,8000,true,0.2791,0.9180,19,"Crying, sobbing",0.2791,48
+donateacry,hungry,771fa0cc-4535-471b-9cec-d26deff8d567-1429803644891-1.7-m-04-hu.wav,8000,true,0.1032,0.2617,69,"Dog",0.1504,46
+donateacry,hungry,789d2553-cbf2-4911-91e4-fb228d231238-1430818517787-1.7-m-26-hu.wav,8000,true,0.2298,0.7383,19,"Crying, sobbing",0.2298,47
+donateacry,hungry,7A22229D-06C2-4AAA-9674-DE5DF1906B3A-1436891933-1.1-m-72-hu.wav,8000,true,0.2121,0.8008,13,"Laughter",0.3383,50
+donateacry,hungry,7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846797-1.1-f-26-hu.wav,8000,true,0.6454,0.9805,19,"Crying, sobbing",0.6454,61
+donateacry,hungry,7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846824-1.1-f-26-hu.wav,8000,true,0.5841,0.9570,19,"Crying, sobbing",0.5841,47
+donateacry,hungry,7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846870-1.1-f-26-hu.wav,8000,true,0.5340,0.9570,19,"Crying, sobbing",0.5340,47
+donateacry,hungry,7B924575-21FC-462A-969E-BABB46D1CBF5-1430055167-1.0-f-72-hu.wav,8000,true,0.6394,0.9414,19,"Crying, sobbing",0.6394,49
+donateacry,hungry,7B924575-21FC-462A-969E-BABB46D1CBF5-1430055220-1.0-f-72-hu.wav,8000,false,0.0198,0.1484,500,"Inside, small room",0.1677,50
+donateacry,hungry,7B924575-21FC-462A-969E-BABB46D1CBF5-1430055234-1.0-f-72-hu.wav,8000,true,0.3422,0.9688,19,"Crying, sobbing",0.3422,49
+donateacry,hungry,7B924575-21FC-462A-969E-BABB46D1CBF5-1430055243-1.0-f-72-hu.wav,8000,true,0.3516,0.8906,19,"Crying, sobbing",0.3516,49
+donateacry,hungry,7CF37029-1040-40B8-ACC9-7E6E5C03AF9B-1429808939-1.0-m-72-hu.wav,8000,true,0.2656,0.9688,19,"Crying, sobbing",0.2656,50
+donateacry,hungry,7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232157-1.0-f-26-hu.wav,8000,true,0.1647,0.9688,0,"Speech",0.2461,48
+donateacry,hungry,7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232166-1.0-f-26-hu.wav,8000,true,0.2133,0.9805,19,"Crying, sobbing",0.2133,52
+donateacry,hungry,7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232180-1.0-f-26-hu.wav,8000,true,0.1824,0.9414,19,"Crying, sobbing",0.1824,52
+donateacry,hungry,7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232195-1.0-f-26-hu.wav,8000,true,0.1406,0.6680,42,"Cough",0.3450,51
+donateacry,hungry,7b0e160e-0505-459e-8ecb-304d7afae9d2-1437486941311-1.7-m-04-hu.wav,8000,true,0.0925,0.5000,0,"Speech",0.2470,52
+donateacry,hungry,7b23d26e-6f97-4e8b-b520-a9fdde21ee91-1432261716253-1.7-m-48-hu.wav,8000,true,0.2665,0.5000,19,"Crying, sobbing",0.2665,54
+donateacry,hungry,7b23d26e-6f97-4e8b-b520-a9fdde21ee91-1432275312750-1.7-m-48-hu.wav,8000,true,0.1977,0.6680,68,"Domestic animals, pets",0.4636,50
+donateacry,hungry,7d1c2cd2-6fa1-499f-8ca8-a298198be4e7-1436850081753-1.7-m-04-hu.wav,8000,true,0.0400,0.1484,0,"Speech",0.1849,43
+donateacry,hungry,7e3de9b8-2be5-473f-b8c3-c2657f1317bb-1430006339251-1.7-f-04-hu.wav,8000,true,0.0511,0.1484,68,"Domestic animals, pets",0.3236,51
+donateacry,hungry,7fd72d70-07c4-40a0-85e9-c91df9bdefb2-1430994916704-1.7-f-04-hu.wav,8000,true,0.0087,0.0430,494,"Silence",0.1737,48
+donateacry,hungry,80130d3a-ceb9-4460-8464-e956bac5c40d-1436850034856-1.7-m-72-hu.wav,8000,true,0.1504,0.6680,19,"Crying, sobbing",0.1504,49
+donateacry,hungry,8057932d-a6af-4d63-903b-37049686e176-1430919675907-1.7-f-72-hu.wav,8000,true,0.0024,0.0117,0,"Speech",0.3759,47
+donateacry,hungry,80f5ab0a-16c1-4738-9209-fbdae52ff769-1430140636917-1.7-f-04-hu.wav,8000,true,0.2410,0.7383,19,"Crying, sobbing",0.2410,50
+donateacry,hungry,815af07e-4c31-4032-8bd1-dab6e60c879e-1433156413683-1.7-m-04-hu.wav,8000,true,0.7284,0.9883,19,"Crying, sobbing",0.7284,50
+donateacry,hungry,815af07e-4c31-4032-8bd1-dab6e60c879e-1433156423585-1.7-m-04-hu.wav,8000,true,0.7809,0.9883,19,"Crying, sobbing",0.7809,49
+donateacry,hungry,81724071-bc5e-4e38-8f35-85a691af5721-1430737552979-1.7-m-04-hu.wav,8000,true,0.1112,0.2617,32,"Humming",0.1289,52
+donateacry,hungry,818A32F4-D5D8-426C-B88C-81A8154AC81A-1430093571-1.0-m-26-hu.wav,8000,true,0.6932,0.9844,19,"Crying, sobbing",0.6932,53
+donateacry,hungry,85FAB169-4DCC-406D-AC93-2F6A8D797DAB-1437632141-1.1-m-04-hu.wav,8000,true,0.4841,0.9805,19,"Crying, sobbing",0.4841,50
+donateacry,hungry,86c2b87a-ae7c-46a3-b6fb-7ebe748812cf-1430036547966-1.7-m-04-hu.wav,8000,false,0.0267,0.1992,0,"Speech",0.2470,51
+donateacry,hungry,86c2b87a-ae7c-46a3-b6fb-7ebe748812cf-1430036562389-1.7-m-04-hu.wav,8000,true,0.0980,0.4141,0,"Speech",0.1794,53
+donateacry,hungry,86c2b87a-ae7c-46a3-b6fb-7ebe748812cf-1430036593222-1.7-f-26-hu.wav,8000,false,0.0078,0.0430,0,"Speech",0.1559,52
+donateacry,hungry,88da3fbd-926b-4ee7-ae8f-85f92f2783b0-1430114329442-1.7-m-04-hu.wav,8000,true,0.6240,0.9688,19,"Crying, sobbing",0.6240,56
+donateacry,hungry,89964233-cbdb-4f34-a819-5f4b5ce3f5f5-1430049852345-1.7-f-04-hu.wav,8000,true,0.3609,0.8516,19,"Crying, sobbing",0.3609,58
+donateacry,hungry,89964233-cbdb-4f34-a819-5f4b5ce3f5f5-1430049868816-1.7-f-04-hu.wav,8000,true,0.4528,0.8906,19,"Crying, sobbing",0.4528,80
+donateacry,hungry,8C13A1F9-62CC-46AA-9192-BECE5CDD5CB0-1430249362-1.0-f-72-hu.wav,8000,true,0.0733,0.2617,68,"Domestic animals, pets",0.1532,65
+donateacry,hungry,8FDA58A7-FDC6-4421-855F-738E6E853E43-1429895742-1.0-m-26-hu.wav,8000,true,0.3483,0.7383,19,"Crying, sobbing",0.3483,58
+donateacry,hungry,8FDA58A7-FDC6-4421-855F-738E6E853E43-1429895751-1.0-m-26-hu.wav,8000,true,0.4378,0.8516,19,"Crying, sobbing",0.4378,62
+donateacry,hungry,8FDA58A7-FDC6-4421-855F-738E6E853E43-1429895780-1.0-m-26-hu.wav,8000,true,0.8029,0.9844,19,"Crying, sobbing",0.8029,49
+donateacry,hungry,8b1faa77-e3ac-48af-bf2a-58aadebefcba-1436798541805-1.7-m-04-hu.wav,8000,true,0.1647,0.7383,19,"Crying, sobbing",0.1647,54
+donateacry,hungry,8c2a1f03-07f4-4aee-a73f-bc57beb2b600-1430761324670-1.7-f-26-hu.wav,8000,true,0.3643,0.8516,19,"Crying, sobbing",0.3643,53
+donateacry,hungry,8c66887c-8251-49fa-903b-c02d56405f58-1436856065644-1.7-m-26-hu.wav,8000,true,0.2981,0.8516,19,"Crying, sobbing",0.2981,59
+donateacry,hungry,8c66887c-8251-49fa-903b-c02d56405f58-1436856137837-1.7-m-26-hu.wav,8000,true,0.5850,0.9570,19,"Crying, sobbing",0.5850,60
+donateacry,hungry,8c920fd0-fa9f-4926-bcac-074767dcbfcd-1436850948195-1.7-m-04-hu.wav,8000,true,0.2894,0.9570,19,"Crying, sobbing",0.2894,47
+donateacry,hungry,8c920fd0-fa9f-4926-bcac-074767dcbfcd-1436856363348-1.7-f-04-hu.wav,8000,true,0.0667,0.1992,0,"Speech",0.3089,48
+donateacry,hungry,8c920fd0-fa9f-4926-bcac-074767dcbfcd-1436856382717-1.7-m-04-hu.wav,8000,true,0.0918,0.2617,68,"Domestic animals, pets",0.6152,45
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430727792958-1.7-f-72-hu.wav,8000,true,0.0039,0.0313,0,"Speech",0.3696,50
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430727806162-1.7-f-72-hu.wav,8000,true,0.0183,0.1094,0,"Speech",0.2590,50
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430729451597-1.7-f-72-hu.wav,8000,false,0.0039,0.0313,494,"Silence",0.4666,47
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430734962301-1.7-f-72-hu.wav,8000,true,0.0063,0.0430,494,"Silence",0.3062,49
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430735028906-1.7-f-72-hu.wav,8000,true,0.3101,0.8008,19,"Crying, sobbing",0.3101,50
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430735040980-1.7-f-72-hu.wav,8000,true,0.1650,0.7383,19,"Crying, sobbing",0.1650,47
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430735057816-1.7-f-72-hu.wav,8000,true,0.2999,0.7383,19,"Crying, sobbing",0.2999,50
+donateacry,hungry,8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430735157938-1.7-f-72-hu.wav,8000,true,0.0261,0.2617,67,"Animal",0.2278,52
+donateacry,hungry,8f5c01dc-6826-4076-a831-027ad61afdaf-1435873509176-1.7-f-26-hu.wav,8000,true,0.4165,0.8008,19,"Crying, sobbing",0.4165,52
+donateacry,hungry,9090c7a3-bebc-4485-aafc-64e4298da3ac-1430088396663-1.7-f-26-hu.wav,8000,true,0.1478,0.6680,4,"Babbling",0.3050,51
+donateacry,hungry,9090c7a3-bebc-4485-aafc-64e4298da3ac-1430109146143-1.7-f-26-hu.wav,8000,true,0.2803,0.7383,19,"Crying, sobbing",0.2803,51
+donateacry,hungry,92d08bbe-553f-4844-85b1-15d572f06ea2-1436873183951-1.7-m-04-hu.wav,8000,true,0.1585,0.7383,67,"Animal",0.2135,47
+donateacry,hungry,92d08bbe-553f-4844-85b1-15d572f06ea2-1436873211119-1.7-m-04-hu.wav,8000,true,0.0924,0.6680,67,"Animal",0.1426,47
+donateacry,hungry,9641D2D5-7D9F-41B2-8345-229AE9555FEC-1430022546-1.0-m-72-hu.wav,8000,true,0.0352,0.1992,72,"Howl",0.1406,48
+donateacry,hungry,96986c8b-9988-4c37-a0f8-e7c4269cc3ac-1431719845836-1.7-m-26-hu.wav,8000,true,0.2409,0.6680,19,"Crying, sobbing",0.2409,44
+donateacry,hungry,990DE219-FCD1-4634-91CE-19AB93E5D2B0-1430214575-1.0-m-04-hu.wav,8000,true,0.0150,0.0430,0,"Speech",0.2611,51
+donateacry,hungry,999bf14b-e417-4b44-b746-9253f81efe38-1430844940177-1.7-m-04-hu.wav,8000,true,0.1160,0.4141,67,"Animal",0.2488,48
+donateacry,hungry,999bf14b-e417-4b44-b746-9253f81efe38-1430972705879-1.7-m-26-hu.wav,8000,false,0.0493,0.2617,68,"Domestic animals, pets",0.2374,47
+donateacry,hungry,999bf14b-e417-4b44-b746-9253f81efe38-1431013054417-1.7-m-26-hu.wav,8000,true,0.1914,0.5859,67,"Animal",0.4594,46
+donateacry,hungry,999bf14b-e417-4b44-b746-9253f81efe38-1431013068243-1.7-m-26-hu.wav,8000,true,0.3816,0.9180,68,"Domestic animals, pets",0.3981,46
+donateacry,hungry,9CFD61B9-BF13-406D-8B2F-F73CFAAF25CB-1430927693-1.0-f-04-hu.wav,8000,true,0.5111,0.9805,19,"Crying, sobbing",0.5111,42
+donateacry,hungry,9CFD61B9-BF13-406D-8B2F-F73CFAAF25CB-1430927704-1.0-f-04-hu.wav,8000,true,0.0499,0.1484,13,"Laughter",0.2326,43
+donateacry,hungry,9CFD61B9-BF13-406D-8B2F-F73CFAAF25CB-1430927716-1.0-f-04-hu.wav,8000,true,0.2858,0.9414,19,"Crying, sobbing",0.2858,48
+donateacry,hungry,9CFD61B9-BF13-406D-8B2F-F73CFAAF25CB-1430927728-1.0-f-04-hu.wav,8000,false,0.0033,0.0195,0,"Speech",0.5249,47
+donateacry,hungry,9CFD61B9-BF13-406D-8B2F-F73CFAAF25CB-1430927741-1.0-f-04-hu.wav,8000,true,0.3158,0.8516,19,"Crying, sobbing",0.3158,47
+donateacry,hungry,9aa8bac5-eeb9-4f19-a4bf-7c439e87364b-1430745312460-1.7-m-04-hu.wav,8000,true,0.0615,0.2617,0,"Speech",0.2015,44
+donateacry,hungry,9aa8bac5-eeb9-4f19-a4bf-7c439e87364b-1430745385374-1.7-m-04-hu.wav,8000,true,0.3984,0.9180,67,"Animal",0.4102,48
+donateacry,hungry,9fe37482-6a64-401d-b8b9-3e47d6ed9ac0-1430047362195-1.7-f-26-hu.wav,8000,true,0.3068,0.7383,68,"Domestic animals, pets",0.3651,51
+donateacry,hungry,9fe37482-6a64-401d-b8b9-3e47d6ed9ac0-1430047373513-1.7-f-26-hu.wav,8000,true,0.3101,0.7383,67,"Animal",0.4817,50
+donateacry,hungry,9fe37482-6a64-401d-b8b9-3e47d6ed9ac0-1430047399844-1.7-f-26-hu.wav,8000,true,0.4267,0.8516,19,"Crying, sobbing",0.4267,51
+donateacry,hungry,9fe37482-6a64-401d-b8b9-3e47d6ed9ac0-1430047590938-1.7-f-26-hu.wav,8000,true,0.5841,0.9570,19,"Crying, sobbing",0.5841,53
+donateacry,hungry,A123AD65-38D3-4A65-AB37-330034765840-1430093687-1.0-m-04-hu.wav,8000,false,0.0006,0.0039,0,"Speech",0.5027,52
+donateacry,hungry,A123AD65-38D3-4A65-AB37-330034765840-1430093699-1.0-m-04-hu.wav,8000,false,0.0030,0.0117,0,"Speech",0.3801,46
+donateacry,hungry,A123AD65-38D3-4A65-AB37-330034765840-1430093710-1.0-m-04-hu.wav,8000,true,0.1475,0.9414,0,"Speech",0.2073,52
+donateacry,hungry,A123AD65-38D3-4A65-AB37-330034765840-1430093726-1.0-m-04-hu.wav,8000,false,0.1190,0.7383,0,"Speech",0.2431,49
+donateacry,hungry,AA2CA7F6-4547-4CC0-AA4C-5D7B64727FB5-1437123487-1.1-f-26-hu.wav,8000,true,0.8468,0.9844,19,"Crying, sobbing",0.8468,55
+donateacry,hungry,AE02C934-F4E5-4C73-818D-56AA6887EC18-1430279441-1.0-m-26-hu.wav,8000,true,0.3498,0.9180,13,"Laughter",0.5159,55
+donateacry,hungry,AE02C934-F4E5-4C73-818D-56AA6887EC18-1430279454-1.0-m-26-hu.wav,8000,true,0.0279,0.1094,67,"Animal",0.1866,50
+donateacry,hungry,B0D9116D-8FA4-41AF-B626-BE508FD5CA04-1430832542-1.0-m-04-hu.wav,8000,true,0.1007,0.4141,0,"Speech",0.2644,50
+donateacry,hungry,B2A105BB-347B-4878-A735-AA4ECF32CD16-1436864116-1.1-m-26-hu.wav,8000,true,0.7560,0.9805,19,"Crying, sobbing",0.7560,50
+donateacry,hungry,B327333E-2DE2-4833-A75A-4C576208BED3-1430087429-1.0-f-48-hu.wav,8000,true,0.3462,0.9180,19,"Crying, sobbing",0.3462,50
+donateacry,hungry,B327333E-2DE2-4833-A75A-4C576208BED3-1430087443-1.0-f-48-hu.wav,8000,false,0.0901,0.5859,514,"White noise",0.2551,49
+donateacry,hungry,B327333E-2DE2-4833-A75A-4C576208BED3-1430087456-1.0-f-48-hu.wav,8000,true,0.5303,0.9844,19,"Crying, sobbing",0.5303,52
+donateacry,hungry,B400D2D0-9FCE-472E-A152-1FF349B9B407-1436845915-1.1-m-04-hu.wav,8000,false,0.0009,0.0117,0,"Speech",0.4880,49
+donateacry,hungry,B456CE9D-CBD4-43E5-899B-8B8B0483F17D-1431015486-1.0-m-72-hu.wav,8000,true,0.2148,0.8008,67,"Animal",0.2846,54
+donateacry,hungry,C249BCDD-0F65-4D6A-82BE-43C4006E3DDB-1436891733-1.1-m-72-hu.wav,8000,true,0.1848,0.6680,19,"Crying, sobbing",0.1848,52
+donateacry,hungry,C249BCDD-0F65-4D6A-82BE-43C4006E3DDB-1436891742-1.1-m-72-hu.wav,8000,true,0.3296,0.9414,19,"Crying, sobbing",0.3296,51
+donateacry,hungry,C421C6FE-DFEE-4080-8AEA-848E7CE4756B-1430548250-1.0-f-48-hu.wav,8000,true,0.1656,0.8008,0,"Speech",0.3606,54
+donateacry,hungry,C421C6FE-DFEE-4080-8AEA-848E7CE4756B-1430548277-1.0-f-26-hu.wav,8000,true,0.2461,0.8008,19,"Crying, sobbing",0.2461,48
+donateacry,hungry,CC8771B1-C84E-4223-A010-029A7629A975-1434107299-1.1-f-04-hu.wav,8000,true,0.2151,0.8008,13,"Laughter",0.2356,48
+donateacry,hungry,D18A30C6-4370-4BE0-83F8-031892F96603-1432989796-1.1-f-04-hu.wav,8000,true,0.5950,0.9805,19,"Crying, sobbing",0.5950,48
+donateacry,hungry,D1CB71F9-EF76-49B3-A703-41D557444D21-1436863366-1.1-m-04-hu.wav,8000,true,0.3627,0.9922,19,"Crying, sobbing",0.3627,51
+donateacry,hungry,D1CB71F9-EF76-49B3-A703-41D557444D21-1436863375-1.1-m-04-hu.wav,8000,true,0.6547,0.9570,19,"Crying, sobbing",0.6547,53
+donateacry,hungry,D54D9C2A-56ED-4338-9D1F-2ADB4E081DAD-1429807587-1.0-m-48-hu.wav,8000,true,0.4444,0.9805,19,"Crying, sobbing",0.4444,48
+donateacry,hungry,D54D9C2A-56ED-4338-9D1F-2ADB4E081DAD-1429807598-1.0-m-48-hu.wav,8000,true,0.6415,0.9805,19,"Crying, sobbing",0.6415,52
+donateacry,hungry,D54D9C2A-56ED-4338-9D1F-2ADB4E081DAD-1430036283-1.0-m-48-hu.wav,8000,true,0.6418,0.9844,19,"Crying, sobbing",0.6418,52
+donateacry,hungry,D54D9C2A-56ED-4338-9D1F-2ADB4E081DAD-1430036301-1.0-m-48-hu.wav,8000,true,0.4811,0.9414,19,"Crying, sobbing",0.4811,51
+donateacry,hungry,D833237F-1F7C-4338-BEDE-84C0CF5F4145-1430083995-1.0-f-26-hu.wav,8000,true,0.4712,0.9805,19,"Crying, sobbing",0.4712,48
+donateacry,hungry,D833237F-1F7C-4338-BEDE-84C0CF5F4145-1430084007-1.0-f-26-hu.wav,8000,true,0.5309,0.9570,19,"Crying, sobbing",0.5309,51
+donateacry,hungry,DB95BF4A-E3E5-4429-A660-DBBCF486E6DF-1430664611-1.0-f-72-hu.wav,8000,true,0.0439,0.1992,67,"Animal",0.0814,51
+donateacry,hungry,DB95BF4A-E3E5-4429-A660-DBBCF486E6DF-1430664633-1.0-f-72-hu.wav,8000,true,0.0574,0.1992,0,"Speech",0.2106,53
+donateacry,hungry,DBA77EDC-D457-4B3A-83B8-B7AFBF272D4E-1436860486-1.1-m-72-hu.wav,8000,false,0.0093,0.1094,0,"Speech",0.6226,47
+donateacry,hungry,DCB33551-F9BA-4B4A-8DA1-A3107E1AD859-1430406483-1.0-m-04-hu.wav,8000,true,0.1602,0.8906,288,"Ocean",0.1647,52
+donateacry,hungry,DCB33551-F9BA-4B4A-8DA1-A3107E1AD859-1430406495-1.0-m-04-hu.wav,8000,true,0.4378,0.9688,19,"Crying, sobbing",0.4378,52
+donateacry,hungry,E2C4BCE0-99FD-49EC-8AB1-5EA5DF7DD8C5-1430042952-1.0-m-04-hu.wav,8000,false,0.4471,0.8906,19,"Crying, sobbing",0.4471,50
+donateacry,hungry,EC2E1160-BC33-450A-A62D-DE2A4C0D42BB-1430039051-1.0-f-48-hu.wav,8000,true,0.9189,0.9883,19,"Crying, sobbing",0.9189,52
+donateacry,hungry,F1AF5794-AD3B-4181-B010-AB835E5BDA64-1430441342-1.0-m-72-hu.wav,8000,true,0.0784,0.4141,13,"Laughter",0.2016,51
+donateacry,hungry,F24DE44B-762C-4149-AC92-96A5E57ED118-1430816918-1.0-m-04-hu.wav,8000,true,0.0742,0.3320,67,"Animal",0.4691,43
+donateacry,hungry,F24DE44B-762C-4149-AC92-96A5E57ED118-1430816936-1.0-m-04-hu.wav,8000,false,0.1722,0.5000,67,"Animal",0.4703,44
+donateacry,hungry,F2F97740-D638-4B6F-9E09-3AC65F06B448-1436849313-1.1-f-48-hu.wav,8000,true,0.3954,0.9414,19,"Crying, sobbing",0.3954,48
+donateacry,hungry,F2F97740-D638-4B6F-9E09-3AC65F06B448-1436849335-1.1-f-48-hu.wav,8000,false,0.1241,0.8008,132,"Music",0.2133,44
+donateacry,hungry,F3BAEDDA-CDC0-4A65-90EE-5C372CEE4F3B-1437012044-1.1-m-26-hu.wav,8000,true,0.4075,0.8906,19,"Crying, sobbing",0.4075,41
+donateacry,hungry,F3BAEDDA-CDC0-4A65-90EE-5C372CEE4F3B-1437012059-1.1-m-26-hu.wav,8000,true,0.4471,0.9414,19,"Crying, sobbing",0.4471,46
+donateacry,hungry,F3BAEDDA-CDC0-4A65-90EE-5C372CEE4F3B-1437012076-1.1-f-26-hu.wav,8000,false,0.1256,0.5000,67,"Animal",0.2491,43
+donateacry,hungry,F4A0C710-AC2D-42E0-8EA9-3E4CAC31EE20-1430318390-1.0-m-04-hu.wav,8000,true,0.6872,0.9688,19,"Crying, sobbing",0.6872,48
+donateacry,hungry,F4A0C710-AC2D-42E0-8EA9-3E4CAC31EE20-1430318400-1.0-m-04-hu.wav,8000,true,0.6581,0.9688,19,"Crying, sobbing",0.6581,51
+donateacry,hungry,F4A0C710-AC2D-42E0-8EA9-3E4CAC31EE20-1430318416-1.0-m-04-hu.wav,8000,true,0.7924,0.9688,19,"Crying, sobbing",0.7924,53
+donateacry,hungry,F4A65A98-ADEE-49C4-9B45-65A8429DF170-1430232330-1.0-m-72-hu.wav,8000,true,0.3528,0.9180,19,"Crying, sobbing",0.3528,50
+donateacry,hungry,F6C6D3EE-F139-48A4-9EAC-0A50EB011CDC-1430103957-1.0-m-04-hu.wav,8000,true,0.5919,0.9844,19,"Crying, sobbing",0.5919,48
+donateacry,hungry,F6C6D3EE-F139-48A4-9EAC-0A50EB011CDC-1430103974-1.0-m-04-hu.wav,8000,true,0.6463,0.9922,19,"Crying, sobbing",0.6463,52
+donateacry,hungry,F950E7E3-A1A5-4A01-99F4-9B155C3C6606-1430305696-1.0-m-72-hu.wav,8000,true,0.0697,0.2617,0,"Speech",0.2524,50
+donateacry,hungry,F95D4BCE-2FB0-4A0C-A058-BFB0674539AF-1430055800-1.0-m-26-hu.wav,8000,true,0.1671,0.6680,4,"Babbling",0.1707,49
+donateacry,hungry,F95D4BCE-2FB0-4A0C-A058-BFB0674539AF-1430055809-1.0-m-26-hu.wav,8000,true,0.0565,0.2617,4,"Babbling",0.1403,51
+donateacry,hungry,F95D4BCE-2FB0-4A0C-A058-BFB0674539AF-1430055950-1.0-m-26-hu.wav,8000,true,0.5316,0.9805,19,"Crying, sobbing",0.5316,49
+donateacry,hungry,FAE74A94-9968-43ED-958C-50D7C4C1F13C-1430770858-1.0-f-22-hu.wav,8000,true,0.1307,0.5000,0,"Speech",0.1716,45
+donateacry,hungry,FAE74A94-9968-43ED-958C-50D7C4C1F13C-1430770871-1.0-f-22-hu.wav,8000,true,0.0733,0.3320,0,"Speech",0.2843,48
+donateacry,hungry,FF2CD2F6-404D-4626-8718-6E6C751F63B8-1431104337-1.0-m-04-hu.wav,8000,true,0.1770,0.5859,13,"Laughter",0.2566,41
+donateacry,hungry,FF2CD2F6-404D-4626-8718-6E6C751F63B8-1431104346-1.0-m-04-hu.wav,8000,true,0.3218,0.8516,19,"Crying, sobbing",0.3218,40
+donateacry,hungry,FF2CD2F6-404D-4626-8718-6E6C751F63B8-1431104360-1.0-m-04-hu.wav,8000,true,0.4120,0.8906,19,"Crying, sobbing",0.4120,41
+donateacry,hungry,FF2CD2F6-404D-4626-8718-6E6C751F63B8-1431104396-1.0-m-04-hu.wav,8000,true,0.1821,0.6680,4,"Babbling",0.1935,41
+donateacry,hungry,FF482278-24C9-4FB0-A7BE-FD92D1FE17B4-1430028319-1.0-m-26-hu.wav,8000,true,0.7061,0.9844,19,"Crying, sobbing",0.7061,40
+donateacry,hungry,a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430016745385-1.7-m-04-hu.wav,8000,true,0.2239,0.7383,19,"Crying, sobbing",0.2239,41
+donateacry,hungry,a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430016779981-1.7-m-26-hu.wav,8000,true,0.1331,0.5859,0,"Speech",0.1397,42
+donateacry,hungry,a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430017191818-1.7-m-26-hu.wav,8000,true,0.0817,0.5859,67,"Animal",0.3164,42
+donateacry,hungry,a56e2494-d2b2-480e-af0b-de9ea8f33572-1436897427825-1.7-f-26-hu.wav,8000,true,0.6220,0.9805,19,"Crying, sobbing",0.6220,48
+donateacry,hungry,a7b13b65-da2c-48ec-8aed-46adcaba705f-1430823489236-1.7-f-26-hu.wav,8000,true,0.1905,0.5859,19,"Crying, sobbing",0.1905,52
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1436910225455-1.7-f-04-hu.wav,8000,true,0.0334,0.1094,494,"Silence",0.1779,53
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1436910235521-1.7-f-04-hu.wav,8000,true,0.2308,0.9180,19,"Crying, sobbing",0.2308,50
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1436982066128-1.7-f-04-hu.wav,8000,true,0.0754,0.5000,67,"Animal",0.3651,50
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1436982075169-1.7-f-04-hu.wav,8000,true,0.1148,0.5000,0,"Speech",0.2124,52
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1436982098411-1.7-f-04-hu.wav,8000,true,0.1394,0.7383,67,"Animal",0.1713,50
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1436988612387-1.7-f-04-hu.wav,8000,true,0.7251,0.9688,19,"Crying, sobbing",0.7251,51
+donateacry,hungry,aaa57dbd-7b88-454a-963e-6faa2f4ed4e7-1437166513710-1.7-f-04-hu.wav,8000,true,0.5108,0.9688,19,"Crying, sobbing",0.5108,52
+donateacry,hungry,ad7fd28b-3e85-4e9b-9e18-af4bda64c60f-1430756389867-1.7-m-72-hu.wav,8000,true,0.1848,0.7383,68,"Domestic animals, pets",0.2861,53
+donateacry,hungry,adb53808-8b13-4c08-b055-6653c75298be-1430133962749-1.7-m-72-hu.wav,8000,false,0.1412,0.7383,0,"Speech",0.1584,49
+donateacry,hungry,adb53808-8b13-4c08-b055-6653c75298be-1430133982281-1.7-m-72-hu.wav,8000,true,0.3792,0.8516,19,"Crying, sobbing",0.3792,52
+donateacry,hungry,adcefe56-90b1-4120-83b1-93008cb6f7f0-1430731683554-1.7-m-04-hu.wav,8000,true,0.2004,0.5859,19,"Crying, sobbing",0.2004,51
+donateacry,hungry,ae5a462b-5424-4b5b-82d5-07ccb61654ab-1430405436291-1.7-f-04-hu.wav,8000,true,0.5364,0.9570,19,"Crying, sobbing",0.5364,48
+donateacry,hungry,ae5a462b-5424-4b5b-82d5-07ccb61654ab-1431155960186-1.7-f-48-hu.wav,8000,true,0.9354,0.9844,19,"Crying, sobbing",0.9354,48
+donateacry,hungry,ae5f103b-5fee-442f-bb1b-d9d0570c46ab-1431533809819-1.7-m-26-hu.wav,8000,true,0.1875,0.4141,13,"Laughter",0.3639,51
+donateacry,hungry,af30880e-5f98-4dc0-b37a-be6b21fa0ba3-1431240037389-1.7-m-26-hu.wav,8000,true,0.3024,0.9570,19,"Crying, sobbing",0.3024,47
+donateacry,hungry,afa44e7f-4187-4f1c-9437-b49ba75f542e-1430629785235-1.7-f-04-hu.wav,8000,true,0.0787,0.6680,0,"Speech",0.4916,50
+donateacry,hungry,b4c460d8-bd6b-4017-9bb8-2ae4ff0c5af1-1432751065608-1.7-f-26-hu.wav,8000,true,0.1397,0.4141,13,"Laughter",0.4315,64
+donateacry,hungry,b5044f9a-6f2e-44fc-8e04-9076a988acf2-1435544527174-1.7-m-04-hu.wav,8000,false,0.0252,0.1484,0,"Speech",0.1403,51
+donateacry,hungry,b8fe4527-5e46-437f-897d-be32112bc1c8-1430166086647-1.7-f-48-hu.wav,8000,true,0.0592,0.1992,67,"Animal",0.3005,44
+donateacry,hungry,b9d0daab-43c8-41f1-86af-3bcdea9af63c-1429979961789-1.7-f-22-hu.wav,8000,true,0.0189,0.0820,67,"Animal",0.2686,46
+donateacry,hungry,bb2bdafb-0477-4be4-8c41-1a6192e8c6d4-1430637640279-1.7-m-72-hu.wav,8000,true,0.0107,0.0586,0,"Speech",0.3617,48
+donateacry,hungry,bb2bdafb-0477-4be4-8c41-1a6192e8c6d4-1430637663087-1.7-m-72-hu.wav,8000,true,0.0612,0.3320,0,"Speech",0.5293,49
+donateacry,hungry,bb2bdafb-0477-4be4-8c41-1a6192e8c6d4-1430637736064-1.7-m-72-hu.wav,8000,true,0.2562,0.8008,0,"Speech",0.3786,49
+donateacry,hungry,be21ef2a-a415-4e8b-bfe6-731bf9956e2c-1431320909516-1.7-f-26-hu.wav,8000,true,0.6466,0.9844,19,"Crying, sobbing",0.6466,49
+donateacry,hungry,bfbc4d23-39b2-4b33-b686-2f048f062b60-1430077722675-1.7-f-72-hu.wav,8000,true,0.0247,0.1094,13,"Laughter",0.2174,46
+donateacry,hungry,c10e2b0f-0cb8-4485-b82f-d453edf97db7-1430738986076-1.7-f-26-hu.wav,8000,true,0.0276,0.1484,67,"Animal",0.3434,52
+donateacry,hungry,c10e2b0f-0cb8-4485-b82f-d453edf97db7-1430739158854-1.7-f-26-hu.wav,8000,false,0.0012,0.0078,494,"Silence",0.4919,44
+donateacry,hungry,c10e2b0f-0cb8-4485-b82f-d453edf97db7-1430739179429-1.7-f-26-hu.wav,8000,true,0.4694,0.9688,19,"Crying, sobbing",0.4694,46
+donateacry,hungry,c42e76b9-a4c1-48f6-a91d-27ab83015874-1430737177322-1.7-f-72-hu.wav,8000,true,0.0739,0.4141,67,"Animal",0.1602,38
+donateacry,hungry,c6fd9d60-0fa7-44c0-b3ce-0192527d7b81-1429978271017-1.7-m-04-hu.wav,8000,true,0.1514,0.7383,0,"Speech",0.3040,37
+donateacry,hungry,c6fd9d60-0fa7-44c0-b3ce-0192527d7b81-1430038968282-1.7-m-04-hu.wav,8000,true,0.3564,0.9414,0,"Speech",0.4189,37
+donateacry,hungry,c6fd9d60-0fa7-44c0-b3ce-0192527d7b81-1430066825817-1.7-m-72-hu.wav,8000,true,0.0286,0.0820,0,"Speech",0.4131,37
+donateacry,hungry,c6fd9d60-0fa7-44c0-b3ce-0192527d7b81-1430068155237-1.7-m-72-hu.wav,8000,true,0.1045,0.4141,67,"Animal",0.1195,38
+donateacry,hungry,c6fd9d60-0fa7-44c0-b3ce-0192527d7b81-1430068167526-1.7-m-72-hu.wav,8000,true,0.1533,0.5859,19,"Crying, sobbing",0.1533,37
+donateacry,hungry,c7fef089-4a65-4b75-bfd4-bae0e3518adf-1430754388848-1.7-m-04-hu.wav,8000,true,0.0436,0.1992,0,"Speech",0.1829,38
+donateacry,hungry,ca7d8d54-13cb-4060-8db4-90651b60c078-1434674769219-1.7-f-26-hu.wav,8000,true,0.3389,0.9570,19,"Crying, sobbing",0.3389,37
+donateacry,hungry,cda99fcf-d010-47b4-8987-f54be313ddbd-1429973787766-1.7-f-26-hu.wav,8000,true,0.0700,0.2617,68,"Domestic animals, pets",0.3651,41
+donateacry,hungry,cde108d0-62c3-47f8-82c4-233c9fba5cdd-1436884406827-1.7-m-48-hu.wav,8000,true,0.0727,0.4141,0,"Speech",0.5054,44
+donateacry,hungry,cde108d0-62c3-47f8-82c4-233c9fba5cdd-1436884444242-1.7-m-48-hu.wav,8000,true,0.6935,0.9844,19,"Crying, sobbing",0.6935,41
+donateacry,hungry,cecd525b-18fd-49e3-b2b9-dfb08b93ad95-1430109958636-1.7-m-26-hu.wav,8000,true,0.0829,0.5859,13,"Laughter",0.1073,44
+donateacry,hungry,d1e236a0-e030-4137-9030-5625026cd098-1430477951092-1.2-m-04-hu.wav,8000,true,0.1115,0.5859,68,"Domestic animals, pets",0.1523,42
+donateacry,hungry,d1e236a0-e030-4137-9030-5625026cd098-1430477960643-1.2-m-04-hu.wav,8000,true,0.5159,0.9570,19,"Crying, sobbing",0.5159,43
+donateacry,hungry,d6cda191-4962-4308-9a36-46d5648a95ed-1428333797380-1.5-f-26-hu.wav,8000,true,0.0713,0.3320,0,"Speech",0.2477,38
+donateacry,hungry,d6cda191-4962-4308-9a36-46d5648a95ed-1430640304482-1.7-m-04-hu.wav,8000,true,0.4522,0.8516,19,"Crying, sobbing",0.4522,49
+donateacry,hungry,d6cda191-4962-4308-9a36-46d5648a95ed-1431882032820-1.7-m-04-hu.wav,8000,true,0.5199,0.9688,19,"Crying, sobbing",0.5199,44
+donateacry,hungry,d6cda191-4962-4308-9a36-46d5648a95ed-1431882043380-1.7-m-04-hu.wav,8000,false,0.3206,0.9414,19,"Crying, sobbing",0.3206,45
+donateacry,hungry,d79affbc-f7b4-4ef0-ae57-be5da4b827bf-1430761514476-1.7-m-72-hu.wav,8000,true,0.0303,0.0820,0,"Speech",0.1523,41
+donateacry,hungry,d79affbc-f7b4-4ef0-ae57-be5da4b827bf-1430761528998-1.7-m-72-hu.wav,8000,true,0.0180,0.0586,0,"Speech",0.2106,41
+donateacry,hungry,dc5429de-26b4-48e2-bc47-bc607b9bba06-1430741828918-1.7-f-72-hu.wav,8000,true,0.1445,0.5859,19,"Crying, sobbing",0.1445,48
+donateacry,hungry,e0717ce2-da25-417c-89a5-58d7175f4a6d-1436966513203-1.7-m-26-hu.wav,8000,true,0.0003,0.0039,295,"Boat, Water vehicle",0.0859,37
+donateacry,hungry,e0cc5beb-50e5-46ef-852e-c92106216e62-1430143334661-1.7-m-04-hu.wav,8000,true,0.3428,0.8008,19,"Crying, sobbing",0.3428,45
+donateacry,hungry,e1e640e2-78cb-4cb7-9ccc-93813bfc251c-1430738640598-1.7-m-72-hu.wav,8000,true,0.2641,0.8008,13,"Laughter",0.2722,52
+donateacry,hungry,e1e640e2-78cb-4cb7-9ccc-93813bfc251c-1430738652322-1.7-m-72-hu.wav,8000,true,0.0718,0.2617,68,"Domestic animals, pets",0.2518,51
+donateacry,hungry,e36730a9-d62b-4752-856f-b42feb1585df-1429975817524-1.7-m-04-hu.wav,8000,true,0.1995,0.9414,19,"Crying, sobbing",0.1995,46
+donateacry,hungry,e37c323c-0edb-4942-be47-3cc0b2de00a1-1434392919844-1.7-f-26-hu.wav,8000,true,0.0736,0.2617,69,"Dog",0.1902,51
+donateacry,hungry,e37c323c-0edb-4942-be47-3cc0b2de00a1-1434392936735-1.7-f-26-hu.wav,8000,true,0.2764,0.8906,13,"Laughter",0.4835,51
+donateacry,hungry,e4051e62-d21d-4bb8-a235-fd7e859ad787-1430739655763-1.7-m-04-hu.wav,8000,true,0.2145,0.5859,19,"Crying, sobbing",0.2145,52
+donateacry,hungry,e4051e62-d21d-4bb8-a235-fd7e859ad787-1430740613780-1.7-f-72-hu.wav,8000,true,0.2163,0.8008,0,"Speech",0.3329,51
+donateacry,hungry,eccb4617-8373-4c4f-b49e-bb2d72bce8d8-1430035348191-1.7-m-26-hu.wav,8000,true,0.1193,0.6680,0,"Speech",0.4468,47
+donateacry,hungry,ed31b187-34af-4ff1-979c-3b8a5905fb7b-1430044808480-1.7-m-04-hu.wav,8000,true,0.4408,0.9688,19,"Crying, sobbing",0.4408,49
+donateacry,hungry,ed31b187-34af-4ff1-979c-3b8a5905fb7b-1430044853892-1.7-f-04-hu.wav,8000,true,0.2952,0.7383,19,"Crying, sobbing",0.2952,49
+donateacry,hungry,ed31b187-34af-4ff1-979c-3b8a5905fb7b-1430044897699-1.7-f-48-hu.wav,8000,true,0.6481,0.9570,19,"Crying, sobbing",0.6481,46
+donateacry,hungry,ed31b187-34af-4ff1-979c-3b8a5905fb7b-1430045366784-1.7-f-04-hu.wav,8000,true,0.4349,0.8906,19,"Crying, sobbing",0.4349,79
+donateacry,hungry,edb5924c-07ba-4eaa-838b-aaf9511a219b-1431894189631-1.7-m-48-hu.wav,8000,true,0.2990,0.8906,19,"Crying, sobbing",0.2990,81
+donateacry,hungry,edb5924c-07ba-4eaa-838b-aaf9511a219b-1431899400326-1.7-m-48-hu.wav,8000,true,0.0445,0.2617,0,"Speech",0.1839,66
+donateacry,hungry,efd13da0-d40e-48bc-b14e-dee28af4d3c6-1430728179252-1.7-m-22-hu.wav,8000,true,0.0802,0.4141,0,"Speech",0.4615,41
+donateacry,hungry,f5b29377-7cd6-4688-942c-5a07add39dc5-1437178455960-1.7-f-26-hu.wav,8000,true,0.0469,0.1992,68,"Domestic animals, pets",0.2254,40
+donateacry,hungry,f896b69d-6241-4b51-9c45-0d628bc827c1-1430090255303-1.7-m-04-hu.wav,8000,true,0.2641,0.9180,19,"Crying, sobbing",0.2641,39
+donateacry,hungry,f896b69d-6241-4b51-9c45-0d628bc827c1-1430090274181-1.7-m-04-hu.wav,8000,true,0.0928,0.8516,0,"Speech",0.2608,42
+donateacry,hungry,f896b69d-6241-4b51-9c45-0d628bc827c1-1430090400166-1.7-m-72-hu.wav,8000,true,0.1674,0.8008,68,"Domestic animals, pets",0.2692,43
+donateacry,hungry,fa8620d3-e7db-4101-aff0-28dbf0d96a5f-1434296505682-1.7-f-04-hu.wav,8000,true,0.5332,0.9805,19,"Crying, sobbing",0.5332,42
+donateacry,hungry,fa8620d3-e7db-4101-aff0-28dbf0d96a5f-1434465485354-1.7-f-04-hu.wav,8000,true,0.7253,0.9844,19,"Crying, sobbing",0.7253,48
+donateacry,tired,03ADDCFB-354E-416D-BF32-260CF47F7060-1433658024-1.1-f-04-ti.wav,8000,true,0.7482,0.9844,19,"Crying, sobbing",0.7482,54
+donateacry,tired,06c4cfa2-7fa6-4fda-91a1-ea186a4acc64-1430029221058-1.7-f-26-ti.wav,8000,true,0.3053,0.9414,19,"Crying, sobbing",0.3053,57
+donateacry,tired,06c4cfa2-7fa6-4fda-91a1-ea186a4acc64-1430029237378-1.7-f-26-ti.wav,8000,true,0.2331,0.5000,67,"Animal",0.3857,50
+donateacry,tired,06c4cfa2-7fa6-4fda-91a1-ea186a4acc64-1430029246453-1.7-f-26-ti.wav,8000,true,0.3701,0.9414,19,"Crying, sobbing",0.3701,42
+donateacry,tired,1309B82C-F146-46F0-A723-45345AFA6EA8-1430059864-1.0-f-04-ti.wav,8000,true,0.5183,0.8516,19,"Crying, sobbing",0.5183,42
+donateacry,tired,1309B82C-F146-46F0-A723-45345AFA6EA8-1431172241-1.0-f-48-ti.wav,8000,true,0.1899,0.8008,19,"Crying, sobbing",0.1899,47
+donateacry,tired,5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144827-1.0-m-48-ti.wav,8000,true,0.0559,0.5859,0,"Speech",0.5589,47
+donateacry,tired,79FF400A-97E2-4701-987D-C7C850D5523C-1430089487-1.0-f-48-ti.wav,8000,true,0.5150,0.9570,19,"Crying, sobbing",0.5150,48
+donateacry,tired,7A22229D-06C2-4AAA-9674-DE5DF1906B3A-1436891944-1.1-m-72-ti.wav,8000,true,0.2758,0.9180,13,"Laughter",0.2918,49
+donateacry,tired,7A22229D-06C2-4AAA-9674-DE5DF1906B3A-1436891957-1.1-m-72-ti.wav,8000,true,0.1674,0.7383,0,"Speech",0.2852,49
+donateacry,tired,B2AABCE0-1F62-4B57-B58A-308959ABDFE7-1437188751-1.1-m-26-ti.wav,8000,true,0.5352,0.9570,19,"Crying, sobbing",0.5352,51
+donateacry,tired,B2AABCE0-1F62-4B57-B58A-308959ABDFE7-1437188766-1.1-m-26-ti.wav,8000,true,0.5592,0.9688,19,"Crying, sobbing",0.5592,48
+donateacry,tired,C421C6FE-DFEE-4080-8AEA-848E7CE4756B-1430548384-1.0-m-26-ti.wav,8000,false,0.0219,0.1484,0,"Speech",0.5688,50
+donateacry,tired,C421C6FE-DFEE-4080-8AEA-848E7CE4756B-1430548393-1.0-f-26-ti.wav,8000,true,0.1872,0.5000,13,"Laughter",0.3576,47
+donateacry,tired,C5127741-5897-468C-A543-7F1B72569F0E-1428333964-1.0-m-26-ti.wav,8000,false,0.0000,0.0000,0,"Speech",0.8005,50
+donateacry,tired,D4665929-8695-4655-927F-63F09B2D4CB8-1430726940-1.0-f-26-ti.wav,8000,true,0.0273,0.1484,13,"Laughter",0.1379,48
+donateacry,tired,b4c460d8-bd6b-4017-9bb8-2ae4ff0c5af1-1430418266487-1.7-f-26-ti.wav,8000,true,0.0877,0.3320,72,"Howl",0.2064,48
+donateacry,tired,ca7d8d54-13cb-4060-8db4-90651b60c078-1434674792223-1.7-f-26-ti.wav,8000,true,0.2409,0.8008,19,"Crying, sobbing",0.2409,43
+donateacry,tired,cecd525b-18fd-49e3-b2b9-dfb08b93ad95-1430110029205-1.7-m-26-ti.wav,8000,true,0.4177,0.9414,19,"Crying, sobbing",0.4177,50
+donateacry,tired,d5abedab-9ed5-48d0-a83b-fc00c33d6d6b-1430079192907-1.7-f-04-ti.wav,8000,true,0.0373,0.1992,13,"Laughter",0.1346,50
+donateacry,tired,d6cda191-4962-4308-9a36-46d5648a95ed-1431587887997-1.7-m-04-ti.wav,8000,true,0.4544,0.9570,19,"Crying, sobbing",0.4544,46
+donateacry,tired,d6cda191-4962-4308-9a36-46d5648a95ed-1431587899682-1.7-m-04-ti.wav,8000,true,0.3034,0.5859,19,"Crying, sobbing",0.3034,50
+donateacry,tired,d6cda191-4962-4308-9a36-46d5648a95ed-1431616581736-1.7-m-04-ti.wav,8000,true,0.7287,0.9805,19,"Crying, sobbing",0.7287,51
+donateacry,tired,eea17285-4ab9-4d34-a2f5-55fc8c866ac6-1431887695278-1.7-f-26-ti.wav,8000,false,0.0000,0.0000,494,"Silence",0.3762,49
+esc50,cat,1-34094-A-5.wav,44100,true,0.0213,0.0586,76,"Cat",0.8711,118
+esc50,cat,1-34094-B-5.wav,44100,true,0.0421,0.2617,76,"Cat",0.7062,53
+esc50,cat,1-47819-A-5.wav,44100,true,0.0017,0.0117,76,"Cat",0.3815,52
+esc50,cat,1-47819-B-5.wav,44100,true,0.0013,0.0117,76,"Cat",0.3372,52
+esc50,cat,1-47819-C-5.wav,44100,false,0.0022,0.0039,76,"Cat",0.4232,54
+esc50,cat,1-56380-A-5.wav,44100,true,0.2721,0.7383,76,"Cat",0.3190,59
+esc50,cat,1-56380-B-5.wav,44100,true,0.0395,0.2617,76,"Cat",0.3819,52
+esc50,cat,1-79113-A-5.wav,44100,true,0.0052,0.0195,67,"Animal",0.5317,53
+esc50,cat,2-110010-A-5.wav,44100,false,0.0052,0.0430,494,"Silence",0.6328,49
+esc50,cat,2-110011-A-5.wav,44100,true,0.0026,0.0156,494,"Silence",0.5352,51
+esc50,cat,2-69131-A-5.wav,44100,true,0.0035,0.0117,76,"Cat",0.4184,50
+esc50,cat,2-69131-B-5.wav,44100,true,0.0768,0.2617,67,"Animal",0.3789,54
+esc50,cat,2-82274-A-5.wav,44100,true,0.0004,0.0039,67,"Animal",0.4939,55
+esc50,cat,2-82274-B-5.wav,44100,true,0.0087,0.0313,76,"Cat",0.4861,53
+esc50,cat,2-83934-A-5.wav,44100,true,0.0113,0.0820,67,"Animal",0.2344,53
+esc50,cat,2-83934-B-5.wav,44100,true,0.0022,0.0078,67,"Animal",0.6610,51
+esc50,cat,3-146964-A-5.wav,44100,false,0.0564,0.2617,68,"Domestic animals, pets",0.2826,52
+esc50,cat,3-146965-A-5.wav,44100,true,0.0369,0.0820,68,"Domestic animals, pets",0.4852,52
+esc50,cat,3-146972-A-5.wav,44100,true,0.0447,0.1484,67,"Animal",0.2478,52
+esc50,cat,3-95694-A-5.wav,44100,true,0.0087,0.0430,67,"Animal",0.5603,53
+esc50,cat,3-95695-A-5.wav,44100,true,0.0022,0.0156,67,"Animal",0.4293,51
+esc50,cat,3-95695-B-5.wav,44100,true,0.0065,0.0195,67,"Animal",0.6220,52
+esc50,cat,3-95697-A-5.wav,44100,false,0.0022,0.0117,494,"Silence",0.4583,51
+esc50,cat,3-95698-A-5.wav,44100,true,0.0208,0.1484,67,"Animal",0.3064,56
+esc50,cat,4-120160-A-5.wav,44100,true,0.0278,0.1484,494,"Silence",0.3446,51
+esc50,cat,4-133047-A-5.wav,44100,true,0.0026,0.0078,76,"Cat",0.9340,57
+esc50,cat,4-133047-B-5.wav,44100,true,0.2261,0.8516,67,"Animal",0.4097,51
+esc50,cat,4-133047-C-5.wav,44100,true,0.0647,0.2617,67,"Animal",0.7791,51
+esc50,cat,4-149940-A-5.wav,44100,true,0.0694,0.2617,68,"Domestic animals, pets",0.4583,51
+esc50,cat,4-149940-B-5.wav,44100,true,0.0321,0.1992,67,"Animal",0.5030,55
+esc50,cat,4-161303-A-5.wav,44100,true,0.0009,0.0078,76,"Cat",0.5981,54
+esc50,cat,4-161303-B-5.wav,44100,false,0.0013,0.0117,494,"Silence",0.5755,50
+esc50,cat,5-169983-A-5.wav,44100,true,0.0030,0.0117,67,"Animal",0.5373,50
+esc50,cat,5-172299-A-5.wav,44100,true,0.0078,0.0117,76,"Cat",0.6771,53
+esc50,cat,5-172639-A-5.wav,44100,true,0.0122,0.0430,0,"Speech",0.1376,54
+esc50,cat,5-177614-A-5.wav,44100,true,0.0842,0.6680,76,"Cat",0.4041,51
+esc50,cat,5-214759-A-5.wav,44100,true,0.0004,0.0039,76,"Cat",0.4084,51
+esc50,cat,5-214759-B-5.wav,44100,true,0.0100,0.0586,76,"Cat",0.5109,52
+esc50,cat,5-256452-A-5.wav,44100,true,0.0174,0.1484,494,"Silence",0.5451,49
+esc50,cat,5-259169-A-5.wav,44100,false,0.0013,0.0117,494,"Silence",0.6272,49
+esc50,coughing,1-19111-A-24.wav,44100,true,0.0017,0.0117,494,"Silence",0.6250,52
+esc50,coughing,1-19118-A-24.wav,44100,false,0.0009,0.0039,494,"Silence",0.6363,50
+esc50,coughing,1-30830-A-24.wav,44100,false,0.0009,0.0039,494,"Silence",0.4631,51
+esc50,coughing,1-52266-A-24.wav,44100,false,0.0074,0.0313,42,"Cough",0.3459,63
+esc50,coughing,1-52323-A-24.wav,44100,false,0.0026,0.0156,42,"Cough",0.5260,50
+esc50,coughing,1-53663-A-24.wav,44100,false,0.0013,0.0078,42,"Cough",0.7435,52
+esc50,coughing,1-58792-A-24.wav,44100,true,0.0252,0.1094,44,"Sneeze",0.1914,53
+esc50,coughing,1-63679-A-24.wav,44100,true,0.0030,0.0156,42,"Cough",0.7517,51
+esc50,coughing,2-108017-A-24.wav,44100,false,0.0204,0.0430,42,"Cough",0.8064,53
+esc50,coughing,2-123896-A-24.wav,44100,false,0.0082,0.0195,42,"Cough",0.4826,53
+esc50,coughing,2-85292-A-24.wav,44100,false,0.0030,0.0078,42,"Cough",0.3082,50
+esc50,coughing,2-87412-A-24.wav,44100,false,0.0004,0.0039,494,"Silence",0.3889,52
+esc50,coughing,2-87794-A-24.wav,44100,false,0.0043,0.0117,0,"Speech",0.1081,51
+esc50,coughing,2-87795-A-24.wav,44100,false,0.0152,0.0586,470,"Rub",0.0916,53
+esc50,coughing,2-87799-A-24.wav,44100,false,0.0122,0.0313,42,"Cough",0.2747,51
+esc50,coughing,2-98676-A-24.wav,44100,false,0.0004,0.0039,494,"Silence",0.5972,48
+esc50,coughing,3-125418-A-24.wav,44100,true,0.0026,0.0195,42,"Cough",0.5100,49
+esc50,coughing,3-132601-A-24.wav,44100,false,0.0000,0.0000,494,"Silence",0.5208,51
+esc50,coughing,3-142604-A-24.wav,44100,false,0.0052,0.0195,42,"Cough",0.7461,51
+esc50,coughing,3-145487-A-24.wav,44100,false,0.0013,0.0117,494,"Silence",0.6250,51
+esc50,coughing,3-146873-A-24.wav,44100,false,0.0000,0.0000,494,"Silence",0.4800,49
+esc50,coughing,3-149042-A-24.wav,44100,false,0.0009,0.0078,494,"Silence",0.6710,61
+esc50,coughing,3-151212-A-24.wav,44100,false,0.0017,0.0156,494,"Silence",0.5365,50
+esc50,coughing,3-151213-A-24.wav,44100,false,0.0004,0.0039,494,"Silence",0.5412,51
+esc50,coughing,4-152995-A-24.wav,44100,false,0.0013,0.0078,494,"Silence",0.3911,60
+esc50,coughing,4-154443-A-24.wav,44100,true,0.0022,0.0117,494,"Silence",0.6259,53
+esc50,coughing,4-155650-A-24.wav,44100,true,0.0030,0.0156,42,"Cough",0.8602,51
+esc50,coughing,4-155650-B-24.wav,44100,false,0.0004,0.0039,494,"Silence",0.2205,53
+esc50,coughing,4-157296-A-24.wav,44100,false,0.0143,0.0586,42,"Cough",0.5551,52
+esc50,coughing,4-169726-A-24.wav,44100,false,0.0000,0.0000,494,"Silence",0.5451,52
+esc50,coughing,4-171396-A-24.wav,44100,true,0.0022,0.0078,42,"Cough",0.3255,50
+esc50,coughing,4-177835-A-24.wav,44100,false,0.0013,0.0078,494,"Silence",0.5330,51
+esc50,coughing,5-178997-A-24.wav,44100,false,0.0061,0.0156,42,"Cough",0.2639,53
+esc50,coughing,5-184871-A-24.wav,44100,false,0.0022,0.0078,42,"Cough",0.4110,52
+esc50,coughing,5-204604-A-24.wav,44100,false,0.0009,0.0078,494,"Silence",0.5451,51
+esc50,coughing,5-207681-A-24.wav,44100,false,0.0013,0.0078,42,"Cough",0.4562,50
+esc50,coughing,5-208761-A-24.wav,44100,true,0.0082,0.0313,42,"Cough",0.6428,68
+esc50,coughing,5-209719-A-24.wav,44100,false,0.0000,0.0000,494,"Silence",0.6354,50
+esc50,coughing,5-211197-A-24.wav,44100,false,0.0017,0.0117,42,"Cough",0.6918,75
+esc50,coughing,5-251489-A-24.wav,44100,false,0.0065,0.0430,494,"Silence",0.6289,58
+esc50,crying_baby,1-187207-A-20.wav,44100,true,0.0456,0.1484,0,"Speech",0.2860,51
+esc50,crying_baby,1-211527-A-20.wav,44100,true,0.1684,0.5859,67,"Animal",0.2222,51
+esc50,crying_baby,1-211527-B-20.wav,44100,true,0.0816,0.3320,13,"Laughter",0.4670,51
+esc50,crying_baby,1-211527-C-20.wav,44100,true,0.4826,0.8008,19,"Crying, sobbing",0.4826,51
+esc50,crying_baby,1-22694-A-20.wav,44100,true,0.6102,0.9883,19,"Crying, sobbing",0.6102,52
+esc50,crying_baby,1-22694-B-20.wav,44100,true,0.4340,0.9688,19,"Crying, sobbing",0.4340,53
+esc50,crying_baby,1-60997-A-20.wav,44100,true,0.6984,0.9844,19,"Crying, sobbing",0.6984,54
+esc50,crying_baby,1-60997-B-20.wav,44100,true,0.9583,0.9844,19,"Crying, sobbing",0.9583,52
+esc50,crying_baby,2-107351-A-20.wav,44100,true,0.4944,0.8516,19,"Crying, sobbing",0.4944,53
+esc50,crying_baby,2-107351-B-20.wav,44100,true,0.6250,0.9805,19,"Crying, sobbing",0.6250,63
+esc50,crying_baby,2-151079-A-20.wav,44100,true,0.6033,0.9414,19,"Crying, sobbing",0.6033,50
+esc50,crying_baby,2-50665-A-20.wav,44100,true,0.3763,0.8008,19,"Crying, sobbing",0.3763,50
+esc50,crying_baby,2-50666-A-20.wav,44100,true,0.5065,0.8906,19,"Crying, sobbing",0.5065,51
+esc50,crying_baby,2-66637-A-20.wav,44100,false,0.4931,0.9805,19,"Crying, sobbing",0.4931,52
+esc50,crying_baby,2-66637-B-20.wav,44100,true,0.2891,0.9180,19,"Crying, sobbing",0.2891,52
+esc50,crying_baby,2-80482-A-20.wav,44100,true,0.8750,0.9961,19,"Crying, sobbing",0.8750,50
+esc50,crying_baby,3-151080-A-20.wav,44100,true,0.9119,0.9922,19,"Crying, sobbing",0.9119,53
+esc50,crying_baby,3-151081-A-20.wav,44100,true,0.7318,0.9414,19,"Crying, sobbing",0.7318,49
+esc50,crying_baby,3-151081-B-20.wav,44100,true,0.5781,0.9180,19,"Crying, sobbing",0.5781,52
+esc50,crying_baby,3-152007-A-20.wav,44100,true,0.4097,0.9688,19,"Crying, sobbing",0.4097,53
+esc50,crying_baby,3-152007-B-20.wav,44100,true,0.9032,0.9883,19,"Crying, sobbing",0.9032,53
+esc50,crying_baby,3-152007-C-20.wav,44100,true,0.3815,0.8906,19,"Crying, sobbing",0.3815,51
+esc50,crying_baby,3-152007-D-20.wav,44100,true,0.6957,0.9414,19,"Crying, sobbing",0.6957,53
+esc50,crying_baby,3-152007-E-20.wav,44100,true,0.9171,0.9844,19,"Crying, sobbing",0.9171,50
+esc50,crying_baby,4-167077-A-20.wav,44100,true,0.5690,0.9844,19,"Crying, sobbing",0.5690,50
+esc50,crying_baby,4-167077-B-20.wav,44100,true,0.8016,0.9922,19,"Crying, sobbing",0.8016,49
+esc50,crying_baby,4-167077-C-20.wav,44100,true,0.6884,0.9688,19,"Crying, sobbing",0.6884,54
+esc50,crying_baby,4-185575-A-20.wav,44100,true,0.5990,0.8516,19,"Crying, sobbing",0.5990,50
+esc50,crying_baby,4-185575-B-20.wav,44100,true,0.2956,0.6680,19,"Crying, sobbing",0.2956,51
+esc50,crying_baby,4-185575-C-20.wav,44100,true,0.1597,0.3320,13,"Laughter",0.3433,52
+esc50,crying_baby,4-59579-A-20.wav,44100,true,0.5534,0.9570,19,"Crying, sobbing",0.5534,53
+esc50,crying_baby,4-59579-B-20.wav,44100,true,0.1832,0.8516,13,"Laughter",0.3694,54
+esc50,crying_baby,5-151085-A-20.wav,44100,true,0.8194,0.9922,19,"Crying, sobbing",0.8194,50
+esc50,crying_baby,5-198411-A-20.wav,44100,true,0.4249,0.8906,19,"Crying, sobbing",0.4249,52
+esc50,crying_baby,5-198411-B-20.wav,44100,true,0.0477,0.1484,13,"Laughter",0.5521,51
+esc50,crying_baby,5-198411-C-20.wav,44100,true,0.3628,0.8906,19,"Crying, sobbing",0.3628,52
+esc50,crying_baby,5-198411-D-20.wav,44100,true,0.2834,0.6680,13,"Laughter",0.3737,62
+esc50,crying_baby,5-198411-E-20.wav,44100,true,0.5751,0.8906,19,"Crying, sobbing",0.5751,54
+esc50,crying_baby,5-198411-F-20.wav,44100,true,0.1059,0.3320,11,"Screaming",0.2218,49
+esc50,crying_baby,5-198411-G-20.wav,44100,true,0.3251,0.8008,19,"Crying, sobbing",0.3251,53
+esc50,laughing,1-1791-A-26.wav,44100,false,0.0000,0.0000,494,"Silence",0.4466,52
+esc50,laughing,1-30039-A-26.wav,44100,false,0.0000,0.0000,0,"Speech",0.7899,53
+esc50,laughing,1-30043-A-26.wav,44100,false,0.0013,0.0078,0,"Speech",0.5178,54
+esc50,laughing,1-33658-A-26.wav,44100,true,0.0061,0.0156,0,"Speech",0.1944,49
+esc50,laughing,1-36164-A-26.wav,44100,true,0.0273,0.1094,0,"Speech",0.1545,53
+esc50,laughing,1-36164-B-26.wav,44100,false,0.0174,0.0430,13,"Laughter",0.3598,51
+esc50,laughing,1-72695-A-26.wav,44100,false,0.0087,0.0156,0,"Speech",0.1536,53
+esc50,laughing,1-73123-A-26.wav,44100,true,0.0126,0.0313,13,"Laughter",0.2005,52
+esc50,laughing,2-109759-A-26.wav,44100,false,0.0156,0.0430,0,"Speech",0.2196,50
+esc50,laughing,2-109759-B-26.wav,44100,false,0.0156,0.0820,13,"Laughter",0.1072,50
+esc50,laughing,2-60791-A-26.wav,44100,true,0.0000,0.0000,0,"Speech",0.7387,52
+esc50,laughing,2-60794-A-26.wav,44100,false,0.0000,0.0000,0,"Speech",0.4714,52
+esc50,laughing,2-60795-A-26.wav,44100,false,0.0000,0.0000,0,"Speech",0.6714,50
+esc50,laughing,2-62226-A-26.wav,44100,true,0.0065,0.0313,13,"Laughter",0.3299,49
+esc50,laughing,2-79769-A-26.wav,44100,true,0.0213,0.0586,13,"Laughter",0.3945,52
+esc50,laughing,2-79775-A-26.wav,44100,false,0.0039,0.0313,494,"Silence",0.3602,50
+esc50,laughing,3-107123-A-26.wav,44100,true,0.0113,0.0430,13,"Laughter",0.2847,52
+esc50,laughing,3-110536-A-26.wav,44100,true,0.0026,0.0195,494,"Silence",0.5612,51
+esc50,laughing,3-118487-A-26.wav,44100,true,0.0187,0.0820,54,"Hiccup",0.1693,54
+esc50,laughing,3-119459-A-26.wav,44100,true,0.0035,0.0117,0,"Speech",0.2170,63
+esc50,laughing,3-126113-A-26.wav,44100,false,0.0252,0.0586,69,"Dog",0.1094,68
+esc50,laughing,3-132747-A-26.wav,44100,false,0.0022,0.0078,127,"Frog",0.2708,50
+esc50,laughing,3-152912-A-26.wav,44100,true,0.0256,0.1484,494,"Silence",0.4453,49
+esc50,laughing,3-152997-A-26.wav,44100,true,0.0117,0.0313,0,"Speech",0.5135,52
+esc50,laughing,4-132803-A-26.wav,44100,false,0.0061,0.0313,0,"Speech",0.2422,54
+esc50,laughing,4-132810-A-26.wav,44100,true,0.0130,0.0586,494,"Silence",0.2296,62
+esc50,laughing,4-132816-A-26.wav,44100,true,0.0234,0.0586,13,"Laughter",0.3685,53
+esc50,laughing,4-133674-A-26.wav,44100,false,0.0000,0.0000,0,"Speech",0.1810,53
+esc50,laughing,4-155670-A-26.wav,44100,false,0.0035,0.0078,0,"Speech",0.5430,52
+esc50,laughing,4-164243-A-26.wav,44100,true,0.0056,0.0156,13,"Laughter",0.2765,53
+esc50,laughing,4-167571-A-26.wav,44100,false,0.0069,0.0313,494,"Silence",0.3611,57
+esc50,laughing,4-181599-A-26.wav,44100,true,0.0208,0.0586,0,"Speech",0.4180,50
+esc50,laughing,5-171118-A-26.wav,44100,false,0.0013,0.0078,0,"Speech",0.6801,53
+esc50,laughing,5-242932-A-26.wav,44100,true,0.0386,0.1094,13,"Laughter",0.5898,54
+esc50,laughing,5-242932-B-26.wav,44100,true,0.0308,0.0820,13,"Laughter",0.8437,50
+esc50,laughing,5-244526-A-26.wav,44100,false,0.0195,0.0430,13,"Laughter",0.2569,51
+esc50,laughing,5-253534-A-26.wav,44100,true,0.0074,0.0156,13,"Laughter",0.3416,52
+esc50,laughing,5-259514-A-26.wav,44100,true,0.0061,0.0313,0,"Speech",0.2938,53
+esc50,laughing,5-263775-A-26.wav,44100,true,0.0734,0.1992,39,"Gasp",0.2244,53
+esc50,laughing,5-263775-B-26.wav,44100,true,0.0135,0.0430,69,"Dog",0.2856,52
